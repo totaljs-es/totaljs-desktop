@@ -21,6 +21,8 @@ on:
           - totalfiles
           - totalsql
           - totalimages
+          - totalssh
+          - totalcolor
       ref:
         description: Commit, branch or tag of totaljs-desktop-src
         required: true
