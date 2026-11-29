@@ -13,6 +13,8 @@ body:
         - TotalFetch
         - TotalFiles
         - TotalImages
+        - TotalQuit
+        - TotalShot
         - TotalSQL
         - TotalSSH
     validations:

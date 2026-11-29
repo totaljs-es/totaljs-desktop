@@ -25,9 +25,11 @@
   <tr><td colspan="2"><b>Media</b></td></tr>
   <tr><td width="220"><a href="totalcolor/"><img src="totalcolor/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalcolor/"><b>TotalColor</b></a></td><td>Pick a colour from your screen, check its contrast and keep your palettes.</td></tr>
   <tr><td width="220"><a href="totalimages/"><img src="totalimages/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalimages/"><b>TotalImages</b></a></td><td>Make pictures lighter, resize them and change their format.</td></tr>
+  <tr><td width="220"><a href="totalshot/"><img src="totalshot/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalshot/"><b>TotalShot</b></a></td><td>Capture your screen, mark it up and share it.</td></tr>
   <tr><td colspan="2"><b>System</b></td></tr>
   <tr><td width="220"><a href="totalfetch/"><img src="totalfetch/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalfetch/"><b>TotalFetch</b></a></td><td>A summary of your computer in your terminal, with your logo, your colour and your lines.</td></tr>
   <tr><td width="220"><a href="totalfiles/"><img src="totalfiles/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalfiles/"><b>TotalFiles</b></a></td><td>Browse local folders and publish selected files over SSH.</td></tr>
+  <tr><td width="220"><a href="totalquit/"><img src="totalquit/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalquit/"><b>TotalQuit</b></a></td><td>Quit the apps you are not using, all at once or as you choose.</td></tr>
   <tr><td width="220"><a href="totalssh/"><img src="totalssh/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalssh/"><b>TotalSSH</b></a></td><td>A terminal for your servers over SSH, with their sessions in tabs.</td></tr>
 </table>
 
