@@ -9,10 +9,12 @@ body:
       options:
         - LessCode
         - TotalCode
+        - TotalColor
         - TotalFetch
         - TotalFiles
         - TotalImages
         - TotalSQL
+        - TotalSSH
     validations:
       required: true
   - type: input
