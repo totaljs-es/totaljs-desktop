@@ -23,6 +23,8 @@ on:
           - totalimages
           - totalssh
           - totalcolor
+          - totalquit
+          - totalshot
       ref:
         description: Commit, branch or tag of totaljs-desktop-src
         required: true
