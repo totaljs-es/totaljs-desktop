@@ -1,0 +1,50 @@
+TotalLaunch opens apps, files and commands with one shortcut, from wherever you are. It also keeps what you copy and works out sums as you type them.
+
+## The bar
+
+- **One shortcut, any app.** Press your keys and the bar opens over what you are doing; Esc or a click elsewhere closes it.
+- **Apps.** A few letters of the name, Enter, and it opens.
+- **Files.** On the Mac, files of your folders by their name: Enter opens one, ⌘Enter shows it in its folder.
+- **Sums.** Write `(1280 - 15) * 3` or `√16 + 2^3` and the answer is there; Enter copies it.
+- **The web.** Anything else can be searched on the web, with the engine you choose.
+
+## Clipboard history
+
+- **What you copied.** The bar opened empty shows the last texts you copied; a word of one finds it. Enter copies it again.
+- **Yours only.** The last 200 texts, on this computer and nowhere else. Clear them, forget one, or turn the history off in the settings.
+
+## Windows in place
+
+- **Halves, full, centre.** "left", "right", "top", "bottom", "full" or "centre" put the window you were in on that part of the screen.
+- On the Mac, the first time, the system asks to let TotalLaunch control the computer, under Privacy and security, Accessibility.
+
+## The computer
+
+- **Lock the screen** and **sleep**, from the bar.
+- **Next to the clock**, and opening with your session if you want.
+
+## Keyboard
+
+| Keys | Action |
+| --- | --- |
+| Your keys | Open or close the bar (⌥Space on the Mac, Ctrl+Alt+Space elsewhere, at first) |
+| ↑ ↓ | Choose |
+| ↩ | Open, copy or do it |
+| ⌘↩ | Show a file in its folder, or forget something copied |
+| Esc | Clear what you typed, then close |
+
+On Windows and Linux, with Ctrl in the place of ⌘.
+
+## Good to know
+
+- Finding files by name is on the Mac, where the system keeps an index of them.
+- Putting windows in place is on the Mac and Windows.
+- While the clipboard history is on, passwords copied from a password manager are kept too: turn it off or clear it when that matters.
+
+## Privacy
+
+TotalLaunch works on your computer and talks to no one, except the search engine you choose when you search the web. What you copy stays on this computer. Nothing is collected about you.
+
+## Report a problem
+
+[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalLaunch, with its version and your system.

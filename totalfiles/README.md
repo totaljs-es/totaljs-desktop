@@ -37,18 +37,21 @@ TotalFiles is a file manager with two panels: two folders side by side, on your 
 - **Sizes.** Folder sizes are counted in the background, and the status bar shows the selection against the total.
 - **Preview and compare.** Space shows a text file. When both panels have a file with the same name, you see them side by side with their differences.
 
-## Servers over SFTP
+## Servers
 
-- **Connections.** Save a server with its folders on both sides. Sign in with a private key, a password or your SSH agent.
-- **The key of the server.** The first time, TotalFiles shows the fingerprint of the server and waits for you to trust it. If it ever changes, it stops and asks again.
+- **SFTP, FTP, S3 and WebDAV.** A server over SFTP or FTP (also over TLS), a bucket of Amazon S3 or of any service that speaks S3, or a WebDAV folder: each in a panel, with the same tools.
+- **Connections.** Save a server with its folders on both sides. Sign in with a private key, a password or your SSH agent over SFTP; with a password or the keys of the bucket elsewhere. Secrets can be kept in the keychain of your system.
+- **The key of the server.** Over SFTP, the first time, TotalFiles shows the fingerprint of the server and waits for you to trust it. If it ever changes, it stops and asks again.
 - **Publish safely.** Upload and download files and whole folder trees, with the current file, the speed and a button to cancel. A cancelled transfer leaves nothing half written.
 - **What changed.** With a server on one side, each local file says whether it is only local or differs in size or date.
-- **A copy of what you replace.** When an upload replaces a file of the server, the old one is kept on the server in a folder named `.totalfiles-…` next to it, and the result tells you where. Remove those folders when you no longer need them.
+- **A copy of what you replace.** When an upload replaces a file of the server, the old one is kept on the server in a folder next to it, `.totalfiles-…` over SFTP and `totalfiles-backup-…` elsewhere, and the result tells you where. Remove those folders when you no longer need them.
 - **Changes under your feet.** If a file of the server changed since you listed it, the upload stops instead of replacing it.
 - **Move both ways.** Move files and folders between your computer and the server: they are copied whole first, and only then is the original taken away (to the Trash, when it was on your computer).
 - **Delete on the server.** A server has no Trash, so TotalFiles tells you before deleting for good. A folder goes with everything in it; a link goes, never what it points at.
 - **Search the server.** Find names in its subfolders and jump to them.
-- **Open a file of the server.** It opens in its app as a copy on your computer; changes to the copy stay there.
+- **Edit a file of the server.** It opens in its app; each time you save it, it goes back to the server, as an upload does. Only the file as it was before you started is kept as a copy.
+- **Synchronize two folders.** See first what is new, changed or only in the destination, then copy only that, and, if you want, take away what is only in the destination. On a server what is replaced or taken away is kept in a `totalfiles-sync-…` folder; on your computer it goes to the Trash. Over FTP files are compared by size, as FTP servers tell their times too roughly.
+- **Permissions.** Over SFTP, who may read, write and run a file or folder, in boxes or as numbers.
 
 ## Keyboard
 
@@ -60,7 +63,7 @@ TotalFiles is a file manager with two panels: two folders side by side, on your 
 | F2 | Rename |
 | Delete | Move to the Trash, or delete from the server for good |
 | Space | Preview the file |
-| Enter (on a file) | Open it with its app (a copy, for a file of the server) |
+| Enter (on a file) | Open it with its app (for a file of the server, saving sends it back) |
 | ⌘R / Ctrl+R | Refresh the panel |
 
 ## Privacy
