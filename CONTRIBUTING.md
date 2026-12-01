@@ -5,6 +5,11 @@ Thank you for helping. You can write in English or Spanish.
 The code of the apps is not in this repository: here are their pages, their downloads and
 their issues. So the best help is to use them and tell us what you find.
 
+## Ask a question
+
+Ask in [Discussions](https://github.com/totaljs-es/totaljs-desktop/discussions): how to do
+something, which app fits, or anything else that is not a problem.
+
 ## Report a problem
 
 [Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new?template=problem.yml)
@@ -27,7 +32,8 @@ larger text size, report it as a problem. We treat it as one.
 
 ## Security
 
-Never in a public issue. See the [security policy](https://github.com/totaljs-es/totaljs-desktop/security/policy).
+Never in a public issue. [Report it in private](https://github.com/totaljs-es/totaljs-desktop/security/advisories/new),
+or see the [security policy](https://github.com/totaljs-es/totaljs-desktop/security/policy).
 
 ## How we behave
 

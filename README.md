@@ -52,6 +52,7 @@
 
 - **A problem?** [Report it](https://github.com/totaljs-es/totaljs-desktop/issues/new?template=problem.yml) and choose the app, its version and your system.
 - **An idea?** [Tell us](https://github.com/totaljs-es/totaljs-desktop/issues/new?template=idea.yml): something an app could do, or a new app.
+- **A question?** Ask in [Discussions](https://github.com/totaljs-es/totaljs-desktop/discussions).
 - **A security problem?** Never in a public issue: see the [security policy](https://github.com/totaljs-es/totaljs-desktop/security/policy).
 
 More in [CONTRIBUTING.md](CONTRIBUTING.md).
