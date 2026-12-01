@@ -45,18 +45,22 @@ TotalFiles is a file manager with two panels: two folders side by side, on your 
 - **What changed.** With a server on one side, each local file says whether it is only local or differs in size or date.
 - **A copy of what you replace.** When an upload replaces a file of the server, the old one is kept on the server in a folder named `.totalfiles-…` next to it, and the result tells you where. Remove those folders when you no longer need them.
 - **Changes under your feet.** If a file of the server changed since you listed it, the upload stops instead of replacing it.
+- **Move both ways.** Move files and folders between your computer and the server: they are copied whole first, and only then is the original taken away (to the Trash, when it was on your computer).
+- **Delete on the server.** A server has no Trash, so TotalFiles tells you before deleting for good. A folder goes with everything in it; a link goes, never what it points at.
+- **Search the server.** Find names in its subfolders and jump to them.
+- **Open a file of the server.** It opens in its app as a copy on your computer; changes to the copy stay there.
 
 ## Keyboard
 
 | Keys | Action |
 | --- | --- |
 | F5 | Copy, upload or download the selection to the other panel |
-| F6 | Move the selection to the other panel |
+| F6 | Move the selection to the other panel, also to and from a server |
 | F7 | New folder |
 | F2 | Rename |
-| Delete | Move to the Trash |
+| Delete | Move to the Trash, or delete from the server for good |
 | Space | Preview the file |
-| Enter (on a file) | Open it with its app |
+| Enter (on a file) | Open it with its app (a copy, for a file of the server) |
 | ⌘R / Ctrl+R | Refresh the panel |
 
 ## Privacy
