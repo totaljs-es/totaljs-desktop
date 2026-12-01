@@ -11,6 +11,12 @@ const app = read('app.json');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 const title = conf.productName;
+// What an app needs from Windows beyond a plain desktop app, from `store` in its app.json:
+// - startupTask: it can open with the session, through the startup task of the package
+//   (the registry entry the app writes elsewhere stays inside the package);
+// - unvirtualizedRegistry: it changes settings of the user in the registry (TotalTraffic:
+//   the proxy of the system and the authorities it trusts), which must reach the real ones.
+const store = app.store || {};
 // The Store asks for the fourth number to be 0.
 const version = pkg.version.replace(/-.*/, '') + '.0';
 const name = `${process.env.STORE_PREFIX}.${title.replace(/[^A-Za-z0-9.-]/g, '')}`;
@@ -19,12 +25,15 @@ fs.writeFileSync(path.join(stage, 'AppxManifest.xml'), `<?xml version="1.0" enco
 <Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
-  IgnorableNamespaces="uap rescap">
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
+  IgnorableNamespaces="uap rescap desktop desktop6">
   <Identity Name="${esc(name)}" Publisher="${esc(process.env.STORE_PUBLISHER)}" Version="${version}" ProcessorArchitecture="${arch}" />
   <Properties>
     <DisplayName>${esc(title)}</DisplayName>
     <PublisherDisplayName>${esc(process.env.STORE_PUBLISHER_NAME)}</PublisherDisplayName>
-    <Logo>Assets\\StoreLogo.png</Logo>
+    <Logo>Assets\\StoreLogo.png</Logo>${store.unvirtualizedRegistry ? `
+    <desktop6:RegistryWriteVirtualization>disabled</desktop6:RegistryWriteVirtualization>` : ''}
   </Properties>
   <Dependencies>
     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
@@ -35,11 +44,17 @@ fs.writeFileSync(path.join(stage, 'AppxManifest.xml'), `<?xml version="1.0" enco
   <Applications>
     <Application Id="App" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements DisplayName="${esc(title)}" Description="${esc(app.short || app.summary)}" BackgroundColor="transparent"
-        Square150x150Logo="Assets\\Square150x150Logo.png" Square44x44Logo="Assets\\Square44x44Logo.png" />
+        Square150x150Logo="Assets\\Square150x150Logo.png" Square44x44Logo="Assets\\Square44x44Logo.png" />${store.startupTask ? `
+      <Extensions>
+        <desktop:Extension Category="windows.startupTask" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="OpenWithSession" Enabled="false" DisplayName="${esc(title)}" />
+        </desktop:Extension>
+      </Extensions>` : ''}
     </Application>
   </Applications>
   <Capabilities>
-    <rescap:Capability Name="runFullTrust" />
+    <rescap:Capability Name="runFullTrust" />${store.unvirtualizedRegistry ? `
+    <rescap:Capability Name="unvirtualizedResources" />` : ''}
   </Capabilities>
 </Package>
 `);
