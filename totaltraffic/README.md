@@ -23,10 +23,67 @@
 <p align="center">On a Mac with <a href="https://brew.sh">Homebrew</a>: <code>brew trust totaljs-es/tap &amp;&amp; brew install --cask totaljs-es/tap/totaltraffic</code></p>
 <!-- /header -->
 
-## What it does
+TotalTraffic shows the traffic of the apps of your computer as it happens: each request and its answer, with everything they carry. It is a proxy that listens on your computer only.
 
-Coming soon.
+## Set it up
+
+The settings walk you through three steps.
+
+1. **The proxy** starts with the app at `127.0.0.1:9191`, or the port you choose. Nothing from the network can use it.
+2. **Which apps go through it.** Every app of the computer, with one button that points the proxy of the system at TotalTraffic; it goes back as it was when you turn it off, stop the proxy or quit, and at the next start if TotalTraffic was closed by force. Or only the commands of a terminal: copy the line it gives you and paste it there. Any other app, a virtual machine or a phone can use `127.0.0.1` and the port as its HTTP and HTTPS proxy.
+3. **Reading HTTPS.** HTTPS is closed to anyone in the middle. To read it, TotalTraffic makes a certificate on your computer, whose key stays in the keychain of the system; you trust it with the system's own prompt, and remove it from the app. Then write the domains whose HTTPS you want to read: `api.example.com`, `*.example.com` for the names under it. Every other domain goes through untouched, and only where it went and how much is shown.
+
+## What you see
+
+- **The list**, live: the time, method, host, path, status, kind, size and time taken of each request, its state by shape and colour.
+- **Each request**: its headers, query and cookies, its body and that of its answer (JSON laid out, pictures shown, gzip and Brotli unpacked) and its times.
+- **Find** by words, and by `host:`, `status:4`, `method:post`, `type:json`; `-word` leaves out what has it.
+
+## Send again
+
+Send a request again as it was, or change it and send it. Copy it as a `curl` command. Write a new one with ⌘N.
+
+## Rules
+
+For the domains read, rules change what happens to the requests they fit; the first rule that fits does it.
+
+- **Answer with a file** of your computer, with the status and kind you choose: the server is not asked.
+- **Send to another server**, keeping the path and the query: from production to `http://localhost:8000`, for example.
+- **Pause** the request, its answer or both, to change them in a panel before they go on: method, address, status, headers and body. Paused traffic waits up to ten minutes, then goes on as it was.
+
+Make a rule from the menu of any request in the list, with its address already written.
+
+## HAR
+
+Save what you see as HAR, the format of the tools of browsers, and open HAR files, from TotalTraffic or from a browser.
+
+## Keyboard
+
+| Keys | Action |
+| --- | --- |
+| ⌘F | Find |
+| ⌘E | Pause or resume the recording |
+| ⌘K | Clear the list |
+| ⌘N | Send a new request |
+| ⌘R | Rules |
+| ⌘S · ⌘O | Save as HAR · open a HAR file |
+| ⌘, | Set up |
+| ⇧⌘P | Every command |
+| ↑ ↓ | Move through the list |
+
+On Windows and Linux, with Ctrl in the place of ⌘.
+
+## Good to know
+
+- Firefox and some apps keep their own list of trusted certificates: give them the file of the certificate, which the settings show.
+- On Linux the certificate is trusted by hand, with the commands the app gives you, and the proxy of the system is set where the desktop has a setting for it (GNOME).
+- WebSockets go through on the domains that are not read.
+- Apps talk to TotalTraffic in HTTP/1.1; it talks to the servers as they prefer.
+
+## Privacy
+
+TotalTraffic works on your computer only: the proxy listens there, and nothing it sees leaves it. The traffic is kept in memory and forgotten when you close the app, unless you save it. Nothing is collected about you.
 
 ## Report a problem
 
-[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalTraffic.
+[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalTraffic, with its version and your system.

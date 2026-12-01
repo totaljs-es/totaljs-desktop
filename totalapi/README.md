@@ -23,10 +23,68 @@
 <p align="center">On a Mac with <a href="https://brew.sh">Homebrew</a>: <code>brew trust totaljs-es/tap &amp;&amp; brew install --cask totaljs-es/tap/totalapi</code></p>
 <!-- /header -->
 
-## What it does
+TotalAPI keeps the requests of your APIs in a collection, sends them with the variables of each environment and checks what they answer. Total.js apps give it their own requests.
 
-Coming soon.
+## Total.js apps
+
+A Total.js 5 app writes `index.js.map` next to its `index.js` when it runs: every route and action, with the schema of its data. Import it, give the collection a name and the address where to try the app, and each route becomes a request.
+
+- Grouped by the first word of their action, with the names of the plugins of the app.
+- **Each action has a form made from its schema**: its parameters, query and data, typed, lists of choices and yes or no where they are, the required fields marked and checked before sending.
+- The call is written as Total.js reads it, and the actions that need a signed-in user are marked.
+- Copy an action as a `TAPI` call for the interface of the app, with jComponent.
+
+## Any API
+
+- Method, address, query, headers, and a JSON, text or form body.
+- Auth with a bearer token, a user and password, or a header of its own (an API key), set on the request, its folder or the whole collection.
+- Copy any request as `curl` or as JavaScript with `fetch`.
+
+## Environments and variables
+
+- **Environments** (local, staging, production…) with their variables: `{{base}}`, `{{token}}`.
+- **Made at each send**: `{{$uid}}` (a `UID()` of Total.js), `{{$guid}}`, `{{$now}}`, `{{$timestamp}}`, `{{$random}}`, `{{$email}}`.
+- **Secret variables** stay in the keychain of the system, never in the file of the collection.
+
+## Signing in
+
+- Each environment keeps its cookies: sign in once and the requests after it go as that user. Forget the cookies to sign out.
+- Or keep a value of an answer in a variable, such as the token after signing in, and use it in the auth of the collection.
+
+## Checks and runs
+
+- **Checks** on each answer: its status, a value of the JSON, a header, a text in the body, the time it took.
+- **Run** a folder or the whole collection, one request after another, and see what passed.
+
+## Collections
+
+Collections are JSON files you keep where you want, saved as you write and readable in Git. Open the recent ones from the start; close one with the red button at the right of the toolbar.
+
+Import requests from `curl` commands, HAR files (from TotalTraffic or a browser) and OpenAPI documents.
+
+## Keyboard
+
+| Keys | Action |
+| --- | --- |
+| ⌘↩ | Send |
+| ⌘N | New request |
+| ⌘O | Open a collection |
+| ⌘E | Environments and variables |
+| ⇧⌘R | Run every request |
+| ⇧⌘P | Every command |
+
+On Windows and Linux, with Ctrl in the place of ⌘.
+
+## Good to know
+
+- The map of a Total.js app is written when the app runs: if it is not next to `index.js`, start the app once.
+- When the routes of the app change, its map changes when it runs again; import it again to have them.
+- Secret variables are kept on each computer: whoever opens the collection elsewhere writes their own.
+
+## Privacy
+
+TotalAPI sends requests only to the addresses you write, from your computer. Collections are files of yours; secrets stay in the keychain. Nothing is collected about you.
 
 ## Report a problem
 
-[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalAPI.
+[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalAPI, with its version and your system.
