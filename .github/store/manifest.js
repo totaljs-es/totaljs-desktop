@@ -17,6 +17,23 @@ const title = conf.productName;
 // - unvirtualizedRegistry: it changes settings of the user in the registry (TotalTraffic:
 //   the proxy of the system and the authorities it trusts), which must reach the real ones.
 const store = app.store || {};
+// The file types the app opens (TotalEdit), from the same list as its installers
+// (bundle.fileAssociations in tauri.conf.json), so it shows in "Open with" of Windows.
+const fileTypes = (conf.bundle?.fileAssociations || []).flatMap((one) => one.ext || []);
+const extensions = [];
+if (store.startupTask) extensions.push(`
+        <desktop:Extension Category="windows.startupTask" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="OpenWithSession" Enabled="false" DisplayName="${esc(title)}" />
+        </desktop:Extension>`);
+if (fileTypes.length) extensions.push(`
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="${esc(title.toLowerCase().replace(/[^a-z0-9]/g, ''))}files">
+            <uap:DisplayName>${esc(title)}</uap:DisplayName>
+            <uap:SupportedFileTypes>${fileTypes.map((ext) => `
+              <uap:FileType>.${esc(String(ext).replace(/^\./, '').toLowerCase())}</uap:FileType>`).join('')}
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>`);
 // The Store asks for the fourth number to be 0.
 const version = pkg.version.replace(/-.*/, '') + '.0';
 const name = `${process.env.STORE_PREFIX}.${title.replace(/[^A-Za-z0-9.-]/g, '')}`;
@@ -44,11 +61,8 @@ fs.writeFileSync(path.join(stage, 'AppxManifest.xml'), `<?xml version="1.0" enco
   <Applications>
     <Application Id="App" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements DisplayName="${esc(title)}" Description="${esc(app.short || app.summary)}" BackgroundColor="transparent"
-        Square150x150Logo="Assets\\Square150x150Logo.png" Square44x44Logo="Assets\\Square44x44Logo.png" />${store.startupTask ? `
-      <Extensions>
-        <desktop:Extension Category="windows.startupTask" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
-          <desktop:StartupTask TaskId="OpenWithSession" Enabled="false" DisplayName="${esc(title)}" />
-        </desktop:Extension>
+        Square150x150Logo="Assets\\Square150x150Logo.png" Square44x44Logo="Assets\\Square44x44Logo.png" />${extensions.length ? `
+      <Extensions>${extensions.join('')}
       </Extensions>` : ''}
     </Application>
   </Applications>
