@@ -118,7 +118,9 @@ jobs:
             # name of the app, else the name of its package.
             exe=""
             for name in "$BIN" "$TITLE" "$APP"; do
-              if [ -n "$name" ] && [ -f "$stage/$name.exe" ]; then exe="$name.exe"; break; fi
+              # Written as the file is, since Windows finds it whatever the case.
+              if [ -n "$name" ]; then exe="$(ls "$stage" | grep -ixF "$name.exe" | head -1 || true)"; fi
+              if [ -n "$exe" ]; then break; fi
             done
             if [ -z "$exe" ]; then echo "::error::No program of $TITLE in the installer"; exit 1; fi
             mkdir -p "$stage/Assets"
