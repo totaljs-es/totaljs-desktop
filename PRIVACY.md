@@ -1,0 +1,49 @@
+# Privacy of the TotalDesktop apps
+
+Spanish Total.js makes the TotalDesktop apps. This page says what they do with your data.
+
+## What the apps collect
+
+Nothing. The apps have no telemetry, no analytics, no advertising and no account with us.
+They send nothing about you, your computer or your use of them to Spanish Total.js or to
+anyone else.
+
+## What stays on your computer
+
+What you work with in an app stays on your computer: your files, your settings, your
+history and the lists you keep. Passwords and keys are kept in the secure store of your
+system (the Keychain on macOS, the Credential Manager on Windows, the Secret Service on
+Linux), never in plain files.
+
+## When an app connects to the network
+
+An app connects only where you tell it to, and only to do what you asked:
+
+- the servers, databases and APIs you add to it (for example over SSH, SFTP, FTP, S3,
+  WebDAV, HTTP or a database connection);
+- the Total.js Code instances you open in TotalCode;
+- in TotalEdit, the icon list of Total.js, when you open the icon picker;
+- in TotalFetch, when its summary shows your public IP address, a request to
+  api.ipify.org, which answers with that address;
+- in TotalLaunch, when you search the web, your browser opens the search engine you chose
+  with what you typed;
+- in TotalTraffic, the traffic of your own computer, which it shows only to you and never
+  sends anywhere.
+
+What you send through those connections goes to those servers, under their own terms.
+
+## Updates
+
+When an app is installed from the Microsoft Store or Homebrew, they handle its updates.
+When you download it from GitHub, the download is between you and GitHub.
+
+## Children
+
+The apps are tools for developers and are not directed at children.
+
+## Changes and questions
+
+If this page changes, the new version is published here with the date below.
+Questions: [open a discussion](https://github.com/totaljs-es/totaljs-desktop/discussions).
+
+Last updated: 1 December 2026.
