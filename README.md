@@ -56,3 +56,7 @@
 - **A security problem?** Never in a public issue: see the [security policy](https://github.com/totaljs-es/totaljs-desktop/security/policy).
 
 More in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+The apps are free to use, at home and at work: see [LICENSE.md](LICENSE.md). The open-source code inside them keeps its own licences: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
