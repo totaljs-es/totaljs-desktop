@@ -28,7 +28,8 @@
   <tr><td width="220"><a href="totalshot/"><img src="totalshot/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalshot/"><b>TotalShot</b></a></td><td>Capture your screen, mark it up and share it.</td></tr>
   <tr><td colspan="2"><b>System</b></td></tr>
   <tr><td width="220"><a href="totalfetch/"><img src="totalfetch/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalfetch/"><b>TotalFetch</b></a></td><td>A summary of your computer in your terminal, with your logo, your colour and your lines.</td></tr>
-  <tr><td width="220"><a href="totalfiles/"><img src="totalfiles/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalfiles/"><b>TotalFiles</b></a></td><td>Browse local folders and publish selected files over SSH.</td></tr>
+  <tr><td width="220"><a href="totalfiles/"><img src="totalfiles/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalfiles/"><b>TotalFiles</b></a></td><td>Two panels for your folders and your servers over SFTP, FTP, S3 and WebDAV.</td></tr>
+  <tr><td width="220"><a href="totallaunch/"><img src="totallaunch/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totallaunch/"><b>TotalLaunch</b></a></td><td>Open apps, files and commands, the clipboard and the calculator, with one shortcut.</td></tr>
   <tr><td width="220"><a href="totalquit/"><img src="totalquit/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalquit/"><b>TotalQuit</b></a></td><td>Quit the apps you are not using, all at once or as you choose.</td></tr>
   <tr><td width="220"><a href="totalssh/"><img src="totalssh/icon.png" width="28" height="28" align="absmiddle" alt="" /></a>&nbsp;&nbsp;<a href="totalssh/"><b>TotalSSH</b></a></td><td>A terminal for your servers over SSH, with their sessions in tabs.</td></tr>
 </table>

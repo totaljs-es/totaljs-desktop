@@ -13,6 +13,7 @@ body:
         - TotalFetch
         - TotalFiles
         - TotalImages
+        - TotalLaunch
         - TotalQuit
         - TotalShot
         - TotalSQL
