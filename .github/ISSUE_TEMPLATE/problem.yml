@@ -8,6 +8,7 @@ body:
       label: App
       options:
         - LessCode
+        - TotalAPI
         - TotalCode
         - TotalColor
         - TotalEdit
@@ -19,6 +20,7 @@ body:
         - TotalShot
         - TotalSQL
         - TotalSSH
+        - TotalTraffic
     validations:
       required: true
   - type: input
