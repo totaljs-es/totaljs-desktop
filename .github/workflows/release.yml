@@ -27,6 +27,8 @@ on:
           - totalshot
           - totallaunch
           - totaledit
+          - totaltraffic
+          - totalapi
       ref:
         description: Commit, branch or tag of totaljs-desktop-src
         required: true
