@@ -103,6 +103,9 @@ jobs:
           TITLE="$(meta src-tauri/tauri.conf.json c.productName)"
           VERSION="$(meta package.json c.version)"
           BIN="$(meta src-tauri/tauri.conf.json "c.mainBinaryName||''")"
+          # The name Cargo gives the program of the app, which a helper of the same app may
+          # share in part (TotalFetch: totalfetch-app beside the totalfetch command).
+          CRATE="$(sed -n 's/^name *= *"\(.*\)"/\1/p' "apps/$APP/src-tauri/Cargo.toml" | head -1)"
           SDK="$(ls -d "/c/Program Files (x86)/Windows Kits/10/bin/"10.*/x64 | sort -V | tail -1)"
           MAKEAPPX="$SDK/makeappx.exe"
           ICONS="apps/$APP/src-tauri/icons"
@@ -115,9 +118,9 @@ jobs:
             rm -rf "$stage"/\$* "$stage/uninstall.exe"
             echo "Files of $arch:"; (cd "$stage" && find . -type f | sort)
             # The program the installer starts: its name in the configuration, else the
-            # name of the app, else the name of its package.
+            # name Cargo gives it, else the name of the app.
             exe=""
-            for name in "$BIN" "$TITLE" "$APP"; do
+            for name in "$BIN" "$CRATE" "$TITLE"; do
               # Written as the file is, since Windows finds it whatever the case.
               if [ -n "$name" ]; then exe="$(ls "$stage" | grep -ixF "$name.exe" | head -1 || true)"; fi
               if [ -n "$exe" ]; then break; fi
