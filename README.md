@@ -48,6 +48,10 @@
 - **Accessible.** Screen readers, high-contrast themes, system text size and reduced motion.
 - **Signed.** The macOS apps are signed and notarized by Apple. The Windows installers are not signed yet: the first time, SmartScreen says it protected your PC; choose **More info → Run anyway**.
 
-## Report a problem
+## Help and ideas
 
-[Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose the app, its version and your system.
+- **A problem?** [Report it](https://github.com/totaljs-es/totaljs-desktop/issues/new?template=problem.yml) and choose the app, its version and your system.
+- **An idea?** [Tell us](https://github.com/totaljs-es/totaljs-desktop/issues/new?template=idea.yml): something an app could do, or a new app.
+- **A security problem?** Never in a public issue: see the [security policy](https://github.com/totaljs-es/totaljs-desktop/security/policy).
+
+More in [CONTRIBUTING.md](CONTRIBUTING.md).

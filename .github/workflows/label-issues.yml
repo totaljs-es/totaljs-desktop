@@ -21,7 +21,8 @@ jobs:
           script: |
             const body = context.payload.issue.body || '';
             const match = body.match(/^### App\s*\n+\s*([A-Za-z0-9 ._-]{1,40})\s*$/m);
-            if (!match) return;
+            // A new app has no label of its own yet.
+            if (!match || match[1].trim() === 'A new app') return;
             const label = 'app:' + match[1].trim().toLowerCase().replace(/[^a-z0-9]+/g, '-');
             try {
               await github.rest.issues.getLabel({ ...context.repo, name: label });

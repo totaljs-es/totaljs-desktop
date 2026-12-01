@@ -1,0 +1,34 @@
+# Written by `cargo xtask catalog` from the apps of the catalog.
+name: An idea
+description: Something an app could do, or an app the catalog could have.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - LessCode
+        - TotalAPI
+        - TotalCode
+        - TotalColor
+        - TotalEdit
+        - TotalFetch
+        - TotalFiles
+        - TotalImages
+        - TotalLaunch
+        - TotalQuit
+        - TotalShot
+        - TotalSQL
+        - TotalSSH
+        - TotalTraffic
+        - A new app
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you would like to do, and how you do it today.
+    validations:
+      required: true

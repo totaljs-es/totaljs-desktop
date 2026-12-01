@@ -1,6 +1,7 @@
 # Written by `cargo xtask catalog` from the apps of the catalog.
 name: A problem with an app
 description: Something does not work as it should.
+labels: [bug]
 body:
   - type: dropdown
     id: app
