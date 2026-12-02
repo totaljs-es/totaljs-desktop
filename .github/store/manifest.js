@@ -40,6 +40,17 @@ if (fileTypes.length) extensions.push(`
             </uap:SupportedFileTypes>
           </uap:FileTypeAssociation>
         </uap:Extension>`);
+// The link schemes the app opens (TotalMail: mailto), from the deep-link plugin's
+// settings in tauri.conf.json, so Windows offers the app for those links.
+const schemes = (conf.plugins?.['deep-link']?.desktop?.schemes || [])
+  .map((scheme) => String(scheme).toLowerCase())
+  .filter((scheme) => /^[a-z][a-z0-9+.-]*$/.test(scheme));
+for (const scheme of schemes) extensions.push(`
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="${esc(scheme)}">
+            <uap:DisplayName>${esc(title)}</uap:DisplayName>
+          </uap:Protocol>
+        </uap:Extension>`);
 // The Store asks for the fourth number to be 0.
 const version = pkg.version.replace(/-.*/, '') + '.0';
 const name = `${process.env.STORE_PREFIX}.${title.replace(/[^A-Za-z0-9.-]/g, '')}`;
