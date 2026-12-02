@@ -19,7 +19,13 @@ const title = conf.productName;
 const store = app.store || {};
 // The file types the app opens (TotalEdit), from the same list as its installers
 // (bundle.fileAssociations in tauri.conf.json), so it shows in "Open with" of Windows.
-const fileTypes = (conf.bundle?.fileAssociations || []).flatMap((one) => one.ext || []);
+// Windows keeps some types for itself (scripts and programs) and refuses a package that
+// asks for them, so those are left out here; the app still opens them.
+const RESERVED = new Set(('accountpicture-ms ade adp app application appref-ms appx asp bas bat cer chm cmd cnt com cpl crt csh der diagcab exe fxp gadget grp hlp hpj hta inf ins isp its js jse ksh lnk mad maf mag mam maq mar mas mat mau mav maw mcf mda mdb mde mdt mdw mdz msc msh msh1 msh1xml msh2 msh2xml mshxml msi msp mst ops osd pcd pif plg prf prg ps1 ps1xml ps2 ps2xml psc1 psc2 pst reg scf scr sct shb shs theme tmp url vb vbe vbp vbs vsmacros vsw webpnp website ws wsc wsf wsh xnk').split(' '));
+const fileTypes = (conf.bundle?.fileAssociations || [])
+  .flatMap((one) => one.ext || [])
+  .map((ext) => String(ext).replace(/^\./, '').toLowerCase())
+  .filter((ext) => !RESERVED.has(ext));
 const extensions = [];
 if (store.startupTask) extensions.push(`
         <desktop:Extension Category="windows.startupTask" Executable="${esc(exe)}" EntryPoint="Windows.FullTrustApplication">
