@@ -6,7 +6,7 @@
 <p align="center">Your mail accounts in one window: fast, safe with every message, and only on your computer.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0-9ad959" alt="Version 0.1.0" />
+  <img src="https://img.shields.io/badge/version-0.1.1-9ad959" alt="Version 0.1.1" />
   <img src="https://img.shields.io/badge/status-ready-2ea44f" alt="Status: ready" />
   <img src="https://img.shields.io/badge/systems-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-0078d4" alt="macOS · Windows · Linux" />
 </p>
@@ -50,6 +50,7 @@ TotalMail keeps your mail accounts in one window, on your computer. It talks to 
 - **Snooze** a message: it leaves your inbox and comes back when you said.
 - **Filters and a vacation reply**, kept on your mail server when it allows it (ManageSieve), so they work with the computer off. Otherwise TotalMail does them while it is open.
 - Archive, junk, flags and folders from the keyboard, from the menu of a message or by dragging it.
+- **Several messages at once**: choose them with ⌘ or Shift and a click, or all with ⌘A, and do it once for all of them.
 
 ## Encryption
 
@@ -68,6 +69,7 @@ Sign and encrypt with OpenPGP. Make your key in the app or import it, and export
 | ⌘P | Print |
 | ⌘F | Search |
 | ↑ ↓ or J K | Move in the list |
+| ⌘ or ⇧ and a click · ⇧↑ ⇧↓ · ⌘A | Choose several · a range · all |
 | Enter | Open the message in its own window |
 
 On Windows and Linux, with Ctrl in the place of ⌘.
