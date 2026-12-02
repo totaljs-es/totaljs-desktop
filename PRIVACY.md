@@ -25,6 +25,8 @@ An app connects only where you tell it to, and only to do what you asked:
 - in LessCode, the list of components of Total.js (cdn.totaljs.com), when you open the window to
   download them;
 - in TotalEdit, the icons of Total.js, when you open the icon picker or a file that uses them;
+- in TotalMail, the mail servers of your accounts, and the sites of the images and links of a
+  message when you ask for them;
 - in TotalFetch, when its summary shows your public IP address, a request to
   api.ipify.org, which answers with that address; and when it shows your GitHub account, the
   `gh` command of your computer asks GitHub for it;

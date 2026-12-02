@@ -12,6 +12,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 
 - [encoding_rs](https://github.com/hsivonen/encoding_rs) 0.8.44
 
+## (MIT OR Apache-2.0) AND Apache-2.0
+
+- [moka](https://github.com/moka-rs/moka) 0.12.16
+
 ## (MIT OR Apache-2.0) AND IJG
 
 - [jpeg-encoder](https://github.com/vstroebel/jpeg-encoder) 0.7.1
@@ -25,6 +29,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [unicode-ident](https://github.com/dtolnay/unicode-ident) 1.0.27
 - [unicode-normalization](https://github.com/unicode-rs/unicode-normalization) 0.1.26
 - [unicode-properties](https://github.com/unicode-rs/unicode-properties) 0.1.5
+
+## 0BSD
+
+- [quoted_printable](https://github.com/staktrace/quoted-printable) 0.5.2
 
 ## 0BSD OR Apache-2.0 OR MIT
 
@@ -83,6 +91,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 
 ## Apache-2.0 OR BSD-1-Clause OR MIT
 
+- [fiat-crypto](https://github.com/mit-plv/fiat-crypto) 0.2.9
 - [fiat-crypto](https://github.com/mit-plv/fiat-crypto) 0.3.0
 
 ## Apache-2.0 OR BSD-2-Clause
@@ -123,6 +132,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [constant_time_eq](https://codeberg.org/cesarb/constant_time_eq) 0.6.1
 - [dunce](https://gitlab.com/kornelski/dunce) 1.0.5
 
+## Apache-2.0 OR GPL-2.0-only
+
+- [self_cell](https://github.com/Voultapher/self_cell) 1.3.0
+
 ## Apache-2.0 OR ISC OR MIT
 
 - [hyper-rustls](https://github.com/rustls/hyper-rustls) 0.27.10
@@ -138,11 +151,15 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 
 - [@tauri-apps/api](https://www.npmjs.com/package/@tauri-apps/api) 2.12.4
 - [@tauri-apps/plugin-notification](https://www.npmjs.com/package/@tauri-apps/plugin-notification) 2.8.1
+- [aead](https://github.com/RustCrypto/traits) 0.5.2
 - [aead](https://github.com/RustCrypto/traits) 0.6.1
 - [aes](https://github.com/RustCrypto/block-ciphers) 0.8.4
 - [aes](https://github.com/RustCrypto/block-ciphers) 0.9.4
+- [aes-gcm](https://github.com/RustCrypto/AEADs) 0.10.3
 - [aes-gcm](https://github.com/RustCrypto/AEADs) 0.11.1
+- [aes-kw](https://github.com/RustCrypto/key-wraps/tree/aes-kw) 0.2.1
 - [aligned](https://github.com/rust-embedded-community/aligned) 0.4.3
+- [ammonia](https://github.com/rust-ammonia/ammonia) 4.2.5
 - [android_log-sys](https://github.com/rust-mobile/android_log-sys-rs) 0.3.2
 - [android_logger](https://github.com/rust-mobile/android_logger-rs) 0.15.1
 - [android_system_properties](https://github.com/nical/android_system_properties) 0.1.6
@@ -150,16 +167,21 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [arbitrary](https://github.com/rust-fuzz/arbitrary/) 1.5.0
 - [arboard](https://github.com/1Password/arboard) 3.7.0
 - [arc-swap](https://github.com/vorner/arc-swap) 1.9.5
+- [argon2](https://github.com/RustCrypto/password-hashes/tree/master/argon2) 0.5.3
 - [argon2](https://github.com/RustCrypto/password-hashes) 0.6.0
+- [array-const-fn-init](https://github.com/haraldh/array-const-fn-init) 0.1.1
 - [arrayvec](https://github.com/bluss/arrayvec) 0.7.8
 - [as-slice](https://github.com/japaric/as-slice) 0.2.1
 - [asn1-rs](https://github.com/rusticata/asn1-rs.git) 0.7.2
 - [asn1-rs-derive](https://github.com/rusticata/asn1-rs.git) 0.6.0
 - [asn1-rs-impl](https://github.com/rusticata/asn1-rs.git) 0.2.0
 - [async-broadcast](https://github.com/smol-rs/async-broadcast) 0.7.2
+- [async-channel](https://github.com/smol-rs/async-channel) 1.9.0
 - [async-channel](https://github.com/smol-rs/async-channel) 2.5.0
+- [async-compression](https://github.com/Nullus157/async-compression) 0.4.54
 - [async-executor](https://github.com/smol-rs/async-executor) 1.14.1
 - [async-fs](https://github.com/smol-rs/async-fs) 2.2.0
+- [async-imap](https://github.com/async-email/async-imap) 0.12.0
 - [async-io](https://github.com/smol-rs/async-io) 2.6.0
 - [async-lock](https://github.com/smol-rs/async-lock) 3.5.0
 - [async-process](https://github.com/smol-rs/async-process) 2.5.0
@@ -168,6 +190,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [async-task](https://github.com/smol-rs/async-task) 4.7.1
 - [async-trait](https://github.com/dtolnay/async-trait) 0.1.92
 - [atomic-waker](https://github.com/smol-rs/atomic-waker) 1.1.2
+- [base16ct](https://github.com/RustCrypto/formats/tree/master/base16ct) 0.2.0
 - [base16ct](https://github.com/RustCrypto/formats) 1.0.0
 - [base64](https://github.com/marshallpierce/rust-base64) 0.21.7
 - [base64](https://github.com/marshallpierce/rust-base64) 0.22.1
@@ -183,6 +206,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [bitflags](https://github.com/bitflags/bitflags) 1.3.2
 - [bitflags](https://github.com/bitflags/bitflags) 2.13.2
 - [bitstream-io](https://github.com/tuffy/bitstream-io) 4.10.0
+- [blake2](https://github.com/RustCrypto/hashes) 0.10.6
 - [blake2](https://github.com/RustCrypto/hashes) 0.11.0
 - [block-buffer](https://github.com/RustCrypto/utils) 0.10.4
 - [block-buffer](https://github.com/RustCrypto/utils) 0.12.1
@@ -190,21 +214,31 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [block-padding](https://github.com/RustCrypto/utils) 0.4.2
 - [blocking](https://github.com/smol-rs/blocking) 1.7.0
 - [blowfish](https://github.com/RustCrypto/block-ciphers) 0.10.0
+- [blowfish](https://github.com/RustCrypto/block-ciphers) 0.9.1
 - [bs58](https://github.com/Nullus157/bs58-rs) 0.5.1
 - [bstr](https://github.com/BurntSushi/bstr) 1.14.0
 - [btoi](https://github.com/niklasf/rust-btoi) 0.5.0
+- [buffer-redux](https://github.com/dignifiedquire/buffer-redux) 1.1.0
 - [bumpalo](https://github.com/fitzgen/bumpalo) 3.20.4
+- [camellia](https://github.com/RustCrypto/block-ciphers) 0.1.0
 - [camino](https://github.com/camino-rs/camino) 1.2.6
 - [cargo-platform](https://github.com/rust-lang/cargo) 0.1.9
+- [cast5](https://github.com/RustCrypto/block-ciphers) 0.11.1
 - [cbc](https://github.com/RustCrypto/block-modes) 0.1.2
 - [cbc](https://github.com/RustCrypto/block-modes) 0.2.1
 - [cesu8](https://github.com/emk/cesu8-rs) 1.1.0
+- [cfb-mode](https://github.com/RustCrypto/block-modes) 0.8.2
 - [cfg-if](https://github.com/rust-lang/cfg-if) 1.0.5
 - [chacha20](https://github.com/RustCrypto/stream-ciphers) 0.10.2
+- [chacha20](https://github.com/RustCrypto/stream-ciphers) 0.9.1
+- [chacha20poly1305](https://github.com/RustCrypto/AEADs/tree/master/chacha20poly1305) 0.10.1
 - [chrono](https://github.com/chronotope/chrono) 0.4.45
 - [cipher](https://github.com/RustCrypto/traits) 0.4.4
 - [cipher](https://github.com/RustCrypto/traits) 0.5.2
+- [cmac](https://github.com/RustCrypto/MACs) 0.7.2
 - [cmov](https://github.com/RustCrypto/utils) 0.5.4
+- [compression-codecs](https://github.com/Nullus157/async-compression) 0.4.49
+- [compression-core](https://github.com/Nullus157/async-compression) 0.4.34
 - [concurrent-queue](https://github.com/smol-rs/concurrent-queue) 2.5.0
 - [connection-string](https://github.com/prisma/connection-string) 0.2.0
 - [const-oid](https://github.com/RustCrypto/formats) 0.10.3
@@ -224,20 +258,25 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [cpufeatures](https://github.com/RustCrypto/utils) 0.2.17
 - [cpufeatures](https://github.com/RustCrypto/utils) 0.3.1
 - [crc-fast](https://github.com/awesomized/crc-fast-rust) 1.10.0
+- [crc24](https://github.com/sellibitze/crc24-rs.git) 0.1.6
 - [crc32fast](https://github.com/srijs/rust-crc32fast) 1.5.5
+- [critical-section](https://github.com/rust-embedded/critical-section) 1.2.0
 - [crossbeam-channel](https://github.com/crossbeam-rs/crossbeam) 0.5.17
 - [crossbeam-deque](https://github.com/crossbeam-rs/crossbeam) 0.8.8
 - [crossbeam-epoch](https://github.com/crossbeam-rs/crossbeam) 0.9.21
 - [crossbeam-queue](https://github.com/crossbeam-rs/crossbeam) 0.3.14
 - [crossbeam-utils](https://github.com/crossbeam-rs/crossbeam) 0.8.23
+- [crypto-bigint](https://github.com/RustCrypto/crypto-bigint) 0.5.5
 - [crypto-bigint](https://github.com/RustCrypto/crypto-bigint) 0.7.11
 - [crypto-common](https://github.com/RustCrypto/traits) 0.1.7
 - [crypto-common](https://github.com/RustCrypto/traits) 0.2.2
 - [crypto-primes](https://github.com/entropyxyz/crypto-primes) 0.7.2
 - [ctor](https://github.com/mmastrac/linktime) 1.0.14
 - [ctr](https://github.com/RustCrypto/block-modes) 0.10.1
+- [ctr](https://github.com/RustCrypto/block-modes) 0.9.2
 - [ctutils](https://github.com/RustCrypto/utils) 0.4.8
 - [curve25519-dalek-derive](https://github.com/dalek-cryptography/curve25519-dalek) 0.1.1
+- [dbl](https://github.com/RustCrypto/utils) 0.3.2
 - [dbus](https://github.com/diwic/dbus-rs) 0.9.12
 - [dbus-secret-service](https://github.com/open-source-cooperative/dbus-secret-service.git) 4.2.0
 - [delegate](https://github.com/kobzol/rust-delegate) 0.13.5
@@ -246,6 +285,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [der-parser](https://github.com/rusticata/der-parser.git) 10.0.0
 - [der_derive](https://github.com/RustCrypto/formats/tree/master/der/derive) 0.7.3
 - [deranged](https://github.com/jhpratt/deranged) 0.5.9
+- [derive_builder](https://github.com/colin-kiegel/rust-derive-builder) 0.20.2
+- [derive_builder_core](https://github.com/colin-kiegel/rust-derive-builder) 0.20.2
+- [derive_builder_macro](https://github.com/colin-kiegel/rust-derive-builder) 0.20.2
+- [des](https://github.com/RustCrypto/block-ciphers) 0.8.1
 - [des](https://github.com/RustCrypto/block-ciphers) 0.9.0
 - [digest](https://github.com/RustCrypto/traits) 0.10.7
 - [digest](https://github.com/RustCrypto/traits) 0.11.3
@@ -257,12 +300,19 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [document-features](https://github.com/slint-ui/document-features) 0.2.12
 - [downcast-rs](https://github.com/marcianx/downcast-rs) 1.2.1
 - [drag](https://crates.io/crates/drag) 2.1.1
+- [dsa](https://github.com/RustCrypto/signatures/tree/master/dsa) 0.6.3
 - [dtoa](https://github.com/dtolnay/dtoa) 1.0.11
 - [dyn-clone](https://github.com/dtolnay/dyn-clone) 1.0.20
+- [eax](https://github.com/RustCrypto/AEADs) 0.5.0
+- [ecdsa](https://github.com/RustCrypto/signatures/tree/master/ecdsa) 0.16.9
 - [ecdsa](https://github.com/RustCrypto/signatures) 0.17.0
+- [ed25519](https://github.com/RustCrypto/signatures/tree/master/ed25519) 2.2.3
 - [ed25519](https://github.com/RustCrypto/signatures) 3.0.0
 - [either](https://github.com/rayon-rs/either) 1.19.0
+- [elliptic-curve](https://github.com/RustCrypto/traits/tree/master/elliptic-curve) 0.13.8
 - [elliptic-curve](https://github.com/RustCrypto/traits) 0.14.3
+- [email-encoding](https://github.com/lettre/email-encoding) 0.4.3
+- [email_address](https://github.com/johnstonskj/rust-email_address.git) 0.2.10
 - [embed_plist](https://github.com/nvzqz/embed-plist-rs) 1.2.2
 - [encoding_rs_io](https://github.com/BurntSushi/encoding_rs_io) 0.1.8
 - [enum_dispatch](https://gitlab.com/antonok/enum_dispatch) 0.3.13
@@ -272,6 +322,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [equivalent](https://github.com/indexmap-rs/equivalent) 1.0.3
 - [erased-serde](https://github.com/dtolnay/erased-serde) 0.4.11
 - [errno](https://github.com/lambda-fairy/rust-errno) 0.3.15
+- [event-listener](https://github.com/smol-rs/event-listener) 2.5.3
 - [event-listener](https://github.com/smol-rs/event-listener) 5.4.2
 - [event-listener-strategy](https://github.com/smol-rs/event-listener-strategy) 0.5.4
 - [fallible-iterator](https://github.com/sfackler/rust-fallible-iterator) 0.2.0
@@ -279,6 +330,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [fallible-streaming-iterator](https://github.com/sfackler/fallible-streaming-iterator) 0.1.9
 - [fastrand](https://github.com/smol-rs/fastrand) 2.5.0
 - [fdeflate](https://github.com/image-rs/fdeflate) 0.3.7
+- [ff](https://github.com/zkcrypto/ff) 0.13.1
 - [ff](https://github.com/zkcrypto/ff) 0.14.0
 - [field-offset](https://github.com/Diggsey/rust-field-offset) 0.3.6
 - [filetime](https://github.com/alexcrichton/filetime) 0.2.30
@@ -303,24 +355,30 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [getrandom](https://github.com/rust-random/getrandom) 0.2.17
 - [getrandom](https://github.com/rust-random/getrandom) 0.3.4
 - [getrandom](https://github.com/rust-random/getrandom) 0.4.3
+- [ghash](https://github.com/RustCrypto/universal-hashes) 0.5.1
 - [ghash](https://github.com/RustCrypto/universal-hashes) 0.6.0
 - [gif](https://github.com/image-rs/image-gif) 0.14.2
 - [glob](https://github.com/rust-lang/glob) 0.3.4
 - [global-hotkey](https://github.com/tauri-apps/global-hotkey) 0.8.0
 - [gloo-timers](https://github.com/rustwasm/gloo/tree/master/crates/timers) 0.3.0
 - [gloo-timers](https://github.com/rustwasm/gloo/tree/master/crates/timers) 0.4.1
+- [group](https://github.com/zkcrypto/group) 0.13.0
 - [group](https://github.com/zkcrypto/group) 0.14.0
 - [half](https://github.com/VoidStarKat/half-rs) 2.7.1
 - [hashbrown](https://github.com/rust-lang/hashbrown) 0.12.3
 - [hashbrown](https://github.com/rust-lang/hashbrown) 0.14.5
 - [hashbrown](https://github.com/rust-lang/hashbrown) 0.15.5
 - [hashbrown](https://github.com/rust-lang/hashbrown) 0.17.2
+- [hashify](https://github.com/stalwartlabs/hashify) 0.2.9
 - [hashlink](https://github.com/djc/hashlink) 0.12.2
 - [heck](https://github.com/withoutboats/heck) 0.4.1
 - [heck](https://github.com/withoutboats/heck) 0.5.0
 - [hermit-abi](https://github.com/hermit-os/hermit-rs) 0.5.3
 - [hex](https://github.com/KokaKiwi/rust-hex) 0.4.3
 - [hex-literal](https://github.com/RustCrypto/utils) 1.1.0
+- [hickory-net](https://github.com/hickory-dns/hickory-dns) 0.26.4
+- [hickory-proto](https://github.com/hickory-dns/hickory-dns) 0.26.4
+- [hickory-resolver](https://github.com/hickory-dns/hickory-dns) 0.26.4
 - [hkdf](https://github.com/RustCrypto/KDFs/) 0.12.4
 - [hkdf](https://github.com/RustCrypto/KDFs/) 0.13.0
 - [hmac](https://github.com/RustCrypto/MACs) 0.12.1
@@ -333,15 +391,18 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [hybrid-array](https://github.com/RustCrypto/hybrid-array) 0.4.15
 - [iana-time-zone](https://github.com/strawlab/iana-time-zone) 0.1.65
 - [iana-time-zone-haiku](https://github.com/strawlab/iana-time-zone) 0.1.2
+- [idea](https://github.com/RustCrypto/block-ciphers) 0.5.1
 - [ident_case](https://github.com/TedDriggs/ident_case) 1.0.1
 - [idna](https://github.com/servo/rust-url/) 1.1.0
 - [idna_adapter](https://github.com/hsivonen/idna_adapter) 1.2.2
 - [image](https://github.com/image-rs/image) 0.25.10
 - [image-webp](https://github.com/image-rs/image-webp) 0.2.4
+- [imap-proto](https://github.com/djc/imap-proto) 0.17.0
 - [indexmap](https://github.com/bluss/indexmap) 1.9.3
 - [indexmap](https://github.com/indexmap-rs/indexmap) 2.14.2
 - [inout](https://github.com/RustCrypto/utils) 0.1.4
 - [inout](https://github.com/RustCrypto/utils) 0.2.6
+- [ipconfig](https://github.com/liranringel/ipconfig) 0.3.4
 - [ipnet](https://github.com/krisprice/ipnet) 2.12.2
 - [itertools](https://github.com/rust-itertools/itertools) 0.14.0
 - [itoa](https://github.com/dtolnay/itoa) 1.0.19
@@ -354,6 +415,8 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [js-sys](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys) 0.3.107
 - [json-patch](https://github.com/idubrov/json-patch) 4.2.0
 - [jsonptr](https://github.com/chanced/jsonptr) 0.7.1
+- [k256](https://github.com/RustCrypto/elliptic-curves/tree/master/k256) 0.13.4
+- [keccak](https://github.com/RustCrypto/sponges/tree/master/keccak) 0.1.6
 - [keccak](https://github.com/RustCrypto/sponges) 0.2.2
 - [kem](https://github.com/RustCrypto/traits) 0.3.0
 - [keyboard-types](https://github.com/pyfisch/keyboard-types) 0.7.0
@@ -367,14 +430,18 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [libc](https://github.com/rust-lang/libc) 0.2.191
 - [libdbus-sys](https://github.com/diwic/dbus-rs) 0.2.7
 - [link-section](https://github.com/mmastrac/linktime) 0.19.4
+- [linkify](https://github.com/robinst/linkify) 0.12.0
 - [litrs](https://github.com/LukasKalbertodt/litrs) 1.1.0
 - [lock_api](https://github.com/Amanieu/parking_lot) 0.4.14
 - [log](https://github.com/rust-lang/log) 0.4.35
 - [mac-notification-sys](https://github.com/h4llow3En/mac-notification-sys) 0.6.15
+- [mail-parser](https://github.com/stalwartlabs/mail-parser) 0.11.9
 - [manyhow](https://github.com/ModProg/manyhow) 0.11.4
 - [manyhow-macros](https://github.com/ModProg/manyhow) 0.11.4
+- [maplit](https://github.com/bluss/maplit) 1.0.2
 - [markup5ever](https://github.com/servo/html5ever) 0.39.0
 - [markup5ever](https://github.com/servo/html5ever) 0.40.0
+- [md-5](https://github.com/RustCrypto/hashes) 0.10.6
 - [md-5](https://github.com/RustCrypto/hashes) 0.11.0
 - [md5](https://github.com/stainless-steel/md5) 0.8.1
 - [memmap2](https://github.com/RazrFalcon/memmap2-rs) 0.9.12
@@ -398,6 +465,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [num](https://github.com/rust-num/num) 0.4.3
 - [num-bigint](https://github.com/rust-num/num-bigint) 0.4.8
 - [num-bigint](https://github.com/rust-num/num-bigint) 0.5.1
+- [num-bigint-dig](https://github.com/dignifiedquire/num-bigint) 0.8.6
 - [num-complex](https://github.com/rust-num/num-complex) 0.4.6
 - [num-conv](https://github.com/jhpratt/num-conv) 0.2.2
 - [num-derive](https://github.com/rust-num/num-derive) 0.4.2
@@ -406,35 +474,48 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [num-rational](https://github.com/rust-num/num-rational) 0.4.2
 - [num-traits](https://github.com/rust-num/num-traits) 0.2.19
 - [num_threads](https://github.com/jhpratt/num_threads) 0.1.8
+- [ocb3](https://github.com/RustCrypto/AEADs) 0.1.0
 - [oid-registry](https://github.com/rusticata/oid-registry.git) 0.8.1
 - [once_cell](https://github.com/matklad/once_cell) 1.21.4
+- [opaque-debug](https://github.com/RustCrypto/utils) 0.3.1
 - [openssl-probe](https://github.com/rustls/openssl-probe) 0.2.2
 - [ordered-stream](https://github.com/danieldg/ordered-stream) 0.2.0
+- [p256](https://github.com/RustCrypto/elliptic-curves/tree/master/p256) 0.13.2
 - [p256](https://github.com/RustCrypto/elliptic-curves) 0.14.0
+- [p384](https://github.com/RustCrypto/elliptic-curves/tree/master/p384) 0.13.1
 - [p384](https://github.com/RustCrypto/elliptic-curves) 0.14.0
+- [p521](https://github.com/RustCrypto/elliptic-curves/tree/master/p521) 0.13.3
 - [p521](https://github.com/RustCrypto/elliptic-curves) 0.14.0
 - [parking](https://github.com/smol-rs/parking) 2.2.1
 - [parking_lot](https://github.com/Amanieu/parking_lot) 0.12.5
 - [parking_lot_core](https://github.com/Amanieu/parking_lot) 0.9.12
+- [password-hash](https://github.com/RustCrypto/traits/tree/master/password-hash) 0.5.0
 - [password-hash](https://github.com/RustCrypto/traits) 0.6.1
 - [paste](https://github.com/dtolnay/paste) 1.0.15
 - [pastey](https://github.com/as1100k/pastey) 0.1.1
 - [pbkdf2](https://github.com/RustCrypto/password-hashes) 0.13.0
+- [pem-rfc7468](https://github.com/RustCrypto/formats/tree/master/pem-rfc7468) 0.7.0
 - [pem-rfc7468](https://github.com/RustCrypto/formats) 1.0.0
 - [percent-encoding](https://github.com/servo/rust-url/) 2.3.2
 - [petgraph](https://github.com/petgraph/petgraph) 0.8.3
+- [pgp](https://github.com/rpgp/rpgp) 0.21.1
 - [phc](https://github.com/RustCrypto/formats) 0.6.1
 - [pin-project](https://github.com/taiki-e/pin-project) 1.2.0
 - [pin-project-internal](https://github.com/taiki-e/pin-project) 1.2.0
 - [pin-project-lite](https://github.com/taiki-e/pin-project-lite) 0.2.18
+- [pin-utils](https://github.com/rust-lang/pin-utils) 0.1.1
 - [piper](https://github.com/smol-rs/piper) 0.2.5
+- [pkcs1](https://github.com/RustCrypto/formats/tree/master/pkcs1) 0.7.5
 - [pkcs1](https://github.com/RustCrypto/formats) 0.8.0
 - [pkcs5](https://github.com/RustCrypto/formats) 0.8.1
+- [pkcs8](https://github.com/RustCrypto/formats/tree/master/pkcs8) 0.10.2
 - [pkcs8](https://github.com/RustCrypto/formats) 0.11.0
 - [png](https://github.com/image-rs/image-png) 0.18.1
 - [polling](https://github.com/smol-rs/polling) 3.11.0
 - [pollster](https://github.com/zesterer/pollster) 1.0.3
+- [poly1305](https://github.com/RustCrypto/universal-hashes) 0.8.0
 - [poly1305](https://github.com/RustCrypto/universal-hashes) 0.9.1
+- [polyval](https://github.com/RustCrypto/universal-hashes) 0.6.2
 - [polyval](https://github.com/RustCrypto/universal-hashes) 0.7.3
 - [portable-atomic](https://github.com/taiki-e/portable-atomic) 1.15.0
 - [portable-atomic-util](https://github.com/taiki-e/portable-atomic-util) 0.2.8
@@ -442,7 +523,9 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [postgres-types](https://github.com/rust-postgres/rust-postgres) 0.2.14
 - [powerfmt](https://github.com/jhpratt/powerfmt) 0.2.1
 - [ppv-lite86](https://github.com/cryptocorrosion/cryptocorrosion) 0.2.21
+- [prefix-trie](https://github.com/tiborschneider/prefix-trie) 0.10.2
 - [primefield](https://github.com/RustCrypto/elliptic-curves) 0.14.0
+- [primeorder](https://github.com/RustCrypto/elliptic-curves/tree/master/primeorder) 0.13.6
 - [primeorder](https://github.com/RustCrypto/elliptic-curves) 0.14.0
 - [proc-macro-crate](https://github.com/bkchr/proc-macro-crate) 1.3.1
 - [proc-macro-crate](https://github.com/bkchr/proc-macro-crate) 2.0.2
@@ -477,10 +560,15 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [regex](https://github.com/rust-lang/regex) 1.13.2
 - [regex-automata](https://github.com/rust-lang/regex) 0.4.19
 - [regex-syntax](https://github.com/rust-lang/regex) 0.8.12
+- [replace_with](https://github.com/alecmocatta/replace_with) 0.1.8
 - [reqwest](https://github.com/seanmonstar/reqwest) 0.12.28
 - [reqwest](https://github.com/seanmonstar/reqwest) 0.13.5
+- [resolv-conf](https://github.com/hickory-dns/resolv-conf) 0.7.6
+- [rfc6979](https://github.com/RustCrypto/signatures/tree/master/rfc6979) 0.4.0
 - [rfc6979](https://github.com/RustCrypto/signatures) 0.6.0
+- [ripemd](https://github.com/RustCrypto/hashes) 0.1.3
 - [rsa](https://github.com/RustCrypto/RSA) 0.10.0
+- [rsa](https://github.com/RustCrypto/RSA) 0.9.10
 - [rustc-hash](https://github.com/rust-lang/rustc-hash) 2.1.3
 - [rusticata-macros](https://github.com/rusticata/rusticata-macros.git) 4.1.0
 - [rustls-pki-types](https://github.com/rustls/pki-types) 1.16.0
@@ -491,6 +579,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [scoped-tls](https://github.com/alexcrichton/scoped-tls) 1.0.1
 - [scopeguard](https://github.com/bluss/scopeguard) 1.2.0
 - [scrypt](https://github.com/RustCrypto/password-hashes) 0.12.0
+- [sec1](https://github.com/RustCrypto/formats/tree/master/sec1) 0.7.3
 - [sec1](https://github.com/RustCrypto/formats) 0.8.1
 - [secrecy](https://github.com/iqlusioninc/crates/tree/main/secrecy) 0.10.3
 - [secret-service](https://github.com/hwchen/secret-service-rs.git) 4.0.0
@@ -512,6 +601,8 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [serde_urlencoded](https://github.com/nox/serde_urlencoded) 0.7.1
 - [serde_with](https://github.com/jonasbb/serde_with/) 3.25.0
 - [serde_with_macros](https://github.com/jonasbb/serde_with/) 3.25.0
+- [serdect](https://github.com/RustCrypto/formats/tree/master/serdect) 0.2.0
+- [serdect](https://github.com/RustCrypto/formats) 0.3.0
 - [serdect](https://github.com/RustCrypto/formats) 0.4.3
 - [serialize-to-javascript](https://github.com/chippers/serialize-to-javascript) 0.1.2
 - [serialize-to-javascript-impl](https://github.com/chippers/serialize-to-javascript) 0.1.2
@@ -519,18 +610,23 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [servo_arc](https://github.com/servo/stylo) 0.5.0
 - [sha1](https://github.com/RustCrypto/hashes) 0.10.7
 - [sha1](https://github.com/RustCrypto/hashes) 0.11.0
+- [sha1-checked](https://github.com/RustCrypto/hashes) 0.10.0
 - [sha2](https://github.com/RustCrypto/hashes) 0.10.9
-- [sha2](https://github.com/RustCrypto/hashes) 0.11.1
+- [sha2](https://github.com/RustCrypto/hashes) 0.11.3
+- [sha3](https://github.com/RustCrypto/hashes) 0.10.9
 - [sha3](https://github.com/RustCrypto/hashes) 0.12.0
 - [shake](https://github.com/RustCrypto/XOFs) 0.1.0
 - [shared_library](https://github.com/tomaka/shared_library/) 0.1.9
 - [shell-words](https://github.com/tmiasko/shell-words) 1.1.1
 - [signal-hook-registry](https://github.com/vorner/signal-hook) 1.4.8
+- [signature](https://github.com/RustCrypto/traits/tree/master/signature) 2.2.0
 - [signature](https://github.com/RustCrypto/traits) 3.0.0
 - [simd_cesu8](https://github.com/seancroach/simd_cesu8) 1.2.0
 - [simdutf8](https://github.com/rusticstuff/simdutf8) 0.1.5
 - [siphasher](https://github.com/jedisct1/rust-siphash) 1.0.4
 - [smallvec](https://github.com/smallvec/smallvec) 1.16.6
+- [snafu](https://github.com/shepmaster/snafu) 0.9.2
+- [snafu-derive](https://github.com/shepmaster/snafu) 0.9.2
 - [socket2](https://github.com/rust-lang/socket2) 0.6.5
 - [softbuffer](https://github.com/rust-windowing/softbuffer) 0.4.8
 - [spki](https://github.com/RustCrypto/formats/tree/master/spki) 0.7.3
@@ -541,6 +637,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [ssh-key](https://github.com/RustCrypto/SSH) 0.7.0-rc.12
 - [stable_deref_trait](https://github.com/storyyeller/stable_deref_trait) 1.2.1
 - [static_assertions](https://github.com/nvzqz/static-assertions-rs) 1.1.0
+- [stop-token](https://github.com/async-rs/stop-token) 0.7.0
 - [string_cache](https://github.com/servo/string-cache) 0.11.0
 - [string_cache](https://github.com/servo/string-cache) 0.9.0
 - [stringprep](https://github.com/sfackler/rust-stringprep) 0.1.5
@@ -550,6 +647,9 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [syn](https://github.com/dtolnay/syn) 2.0.119
 - [syn](https://github.com/dtolnay/syn) 3.0.10
 - [sys-locale](https://github.com/1Password/sys-locale) 0.3.2
+- [system-configuration](https://github.com/mullvad/system-configuration-rs) 0.8.0
+- [system-configuration-sys](https://github.com/mullvad/system-configuration-rs) 0.6.0
+- [tagptr](https://github.com/oliver-giersch/tagptr.git) 0.2.0
 - [tao-macros](https://github.com/tauri-apps/tao) 0.1.4
 - [tar](https://github.com/composefs/tar-rs) 0.4.46
 - [target-features](https://github.com/calebzulawski/target-features) 0.1.6
@@ -558,6 +658,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [tauri-macros](https://github.com/tauri-apps/tauri) 2.7.6
 - [tauri-plugin-autostart](https://github.com/tauri-apps/plugins-workspace) 2.7.0
 - [tauri-plugin-clipboard-manager](https://github.com/tauri-apps/plugins-workspace) 2.5.0
+- [tauri-plugin-deep-link](https://github.com/tauri-apps/plugins-workspace) 2.6.3
 - [tauri-plugin-dialog](https://github.com/tauri-apps/plugins-workspace) 2.8.4
 - [tauri-plugin-drag](https://crates.io/crates/tauri-plugin-drag) 2.1.1
 - [tauri-plugin-fs](https://github.com/tauri-apps/plugins-workspace) 2.7.1
@@ -595,11 +696,16 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [toml_parser](https://github.com/toml-rs/toml) 1.1.6+spec-1.1.0
 - [toml_writer](https://github.com/toml-rs/toml) 1.2.0+spec-1.1.0
 - [tray-icon](https://github.com/tauri-apps/tray-icon) 0.25.1
+- [twofish](https://github.com/RustCrypto/block-ciphers) 0.7.1
 - [typed-path](https://github.com/chipsenkbeil/typed-path) 0.13.0
 - [typeid](https://github.com/dtolnay/typeid) 1.0.3
 - [typenum](https://github.com/paholg/typenum) 1.20.1
 - [unicode-bidi](https://github.com/servo/unicode-bidi) 0.3.18
+- [unicode-script](https://github.com/unicode-rs/unicode-script) 0.5.9
+- [unicode-security](https://github.com/unicode-rs/unicode-security) 0.1.3
 - [unicode-segmentation](https://github.com/unicode-rs/unicode-segmentation) 1.13.3
+- [unicode-xid](https://github.com/unicode-rs/unicode-xid) 0.2.6
+- [universal-hash](https://github.com/RustCrypto/traits) 0.5.1
 - [universal-hash](https://github.com/RustCrypto/traits) 0.6.1
 - [uom](https://github.com/iliekturtles/uom) 0.38.0
 - [ureq](https://github.com/algesten/ureq) 3.5.2
@@ -746,12 +852,16 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [alloc-no-stdlib](https://github.com/dropbox/rust-alloc-no-stdlib) 3.0.0
 - [alloc-stdlib](https://github.com/dropbox/rust-alloc-no-stdlib) 0.3.0
 - [avif-serialize](https://github.com/kornelski/avif-serialize) 0.8.9
+- [curve25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek) 4.1.3
 - [curve25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek) 5.1.0
+- [cx448](https://github.com/dignifiedquire/cx448) 0.1.1
+- [ed25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek) 2.2.0
 - [ed25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek/tree/main/ed25519-dalek) 3.0.0
 - [exr](https://github.com/johannesvollmer/exrs) 1.74.3
 - [lebe](https://github.com/johannesvollmer/lebe) 0.5.3
 - [ravif](https://github.com/kornelski/cavif-rs) 0.13.0
 - [subtle](https://github.com/dalek-cryptography/subtle) 2.6.1
+- [x25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek/tree/main/x25519-dalek) 2.0.1
 
 ## BSD-3-Clause AND MIT
 
@@ -846,6 +956,9 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [atk-sys](https://github.com/gtk-rs/gtk3-rs) 0.18.2
 - [auto-launch](https://github.com/zzzgydi/auto-launch.git) 0.6.0
 - [av-scenechange](https://github.com/rust-av/av-scenechange) 0.14.1
+- [bitfields](https://github.com/gregorygaines/bitfields-rs) 1.0.3
+- [bitfields-impl](https://github.com/gregorygaines/bitfields-rs) 1.0.3
+- [bitvec](https://github.com/bitvecto-rs/bitvec) 1.1.1
 - [block2](https://github.com/madsmtm/objc2) 0.6.2
 - [bytes](https://github.com/tokio-rs/bytes) 1.12.2
 - [cairo-rs](https://github.com/gtk-rs/gtk-rs-core) 0.18.5
@@ -856,13 +969,17 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [codemirror](https://www.npmjs.com/package/codemirror) 6.0.2
 - [color_quant](https://github.com/image-rs/color_quant.git) 1.1.0
 - [combine](https://github.com/Marwes/combine) 4.6.9
+- [convert_case](https://github.com/rutrum/convert-case) 0.10.0
 - [cookie-factory](https://github.com/rust-bakery/cookie-factory) 0.3.3
 - [crelt](https://www.npmjs.com/package/crelt) 1.0.7
 - [crunchy](https://github.com/eira-fransham/crunchy) 0.2.4
+- [darling](https://github.com/TedDriggs/darling) 0.20.11
 - [darling](https://github.com/TedDriggs/darling) 0.23.0
 - [darling](https://github.com/TedDriggs/darling) 0.24.1
+- [darling_core](https://github.com/TedDriggs/darling) 0.20.11
 - [darling_core](https://github.com/TedDriggs/darling) 0.23.0
 - [darling_core](https://github.com/TedDriggs/darling) 0.24.1
+- [darling_macro](https://github.com/TedDriggs/darling) 0.20.11
 - [darling_macro](https://github.com/TedDriggs/darling) 0.23.0
 - [darling_macro](https://github.com/TedDriggs/darling) 0.24.1
 - [dashmap](https://github.com/xacrimon/dashmap) 6.2.1
@@ -887,6 +1004,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [fax](https://github.com/pdf-rs/fax) 0.2.7
 - [fern](https://github.com/daboross/fern) 0.7.1
 - [filedescriptor](https://github.com/wezterm/wezterm) 0.8.3
+- [funty](https://github.com/myrrlyn/funty) 2.0.0
 - [gbm](https://github.com/Smithay/gbm.rs) 0.18.0
 - [gbm-sys](https://github.com/Drakulix/gbm.rs/tree/master/gbm-sys) 0.4.0
 - [gdk](https://github.com/gtk-rs/gtk3-rs) 0.18.2
@@ -907,6 +1025,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [gtk-sys](https://github.com/gtk-rs/gtk3-rs) 0.18.2
 - [gtk3-macros](https://github.com/gtk-rs/gtk3-rs) 0.18.2
 - [h2](https://github.com/hyperium/h2) 0.4.20
+- [hostname](https://github.com/djc/hostname) 0.4.2
 - [http-body](https://github.com/hyperium/http-body) 1.1.0
 - [http-body-util](https://github.com/hyperium/http-body) 0.1.5
 - [http-range](https://github.com/bancek/rust-http-range.git) 0.1.6
@@ -922,6 +1041,8 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [keyed_priority_queue](https://github.com/AngelicosPhosphoros/keyed_priority_queue) 0.4.2
 - [lazy-regex](https://github.com/Canop/lazy-regex) 3.6.2
 - [lazy-regex-proc_macros](https://github.com/Canop/lazy-regex/tree/main/src/proc_macros) 3.6.2
+- [lettre](https://github.com/lettre/lettre) 0.11.24
+- [libm](https://github.com/rust-lang/compiler-builtins) 0.2.16
 - [libredox](https://gitlab.redox-os.org/redox-os/libredox.git) 0.1.25
 - [libspa](https://gitlab.freedesktop.org/pipewire/pipewire-rs) 0.10.1
 - [libspa-sys](https://gitlab.freedesktop.org/pipewire/pipewire-rs) 0.10.1
@@ -945,6 +1066,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [objc2-foundation](https://github.com/madsmtm/objc2) 0.3.2
 - [open](https://github.com/Byron/open-rs) 5.4.5
 - [ordered-multimap](https://github.com/sgodwincs/ordered-multimap-rs) 0.7.3
+- [orderedmap](https://www.npmjs.com/package/orderedmap) 2.1.1
 - [os_info](https://github.com/stanislav-tkach/os_info) 3.15.0
 - [os_pipe](https://github.com/oconnor663/os_pipe.rs) 1.2.3
 - [oxipng](https://github.com/oxipng/oxipng) 10.2.1
@@ -965,12 +1087,23 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [portable-pty](https://github.com/wezterm/wezterm) 0.9.0
 - [precomputed-hash](https://github.com/emilio/precomputed-hash) 0.1.1
 - [pretty-hex](https://github.com/wolandr/pretty-hex) 0.4.3
+- [prosemirror-commands](https://www.npmjs.com/package/prosemirror-commands) 1.7.2
+- [prosemirror-history](https://www.npmjs.com/package/prosemirror-history) 1.5.2
+- [prosemirror-inputrules](https://www.npmjs.com/package/prosemirror-inputrules) 1.7.0
+- [prosemirror-keymap](https://www.npmjs.com/package/prosemirror-keymap) 1.2.3
+- [prosemirror-model](https://www.npmjs.com/package/prosemirror-model) 1.25.13
+- [prosemirror-schema-list](https://www.npmjs.com/package/prosemirror-schema-list) 1.6.1
+- [prosemirror-state](https://www.npmjs.com/package/prosemirror-state) 1.4.4
+- [prosemirror-transform](https://www.npmjs.com/package/prosemirror-transform) 1.12.7
+- [prosemirror-view](https://www.npmjs.com/package/prosemirror-view) 1.44.0
 - [quick-xml](https://github.com/tafia/quick-xml) 0.41.0
 - [quick-xml](https://github.com/tafia/quick-xml) 0.42.0
+- [radium](https://github.com/bitvecto-rs/radium) 0.7.0
 - [redox_syscall](https://gitlab.redox-os.org/redox-os/syscall) 0.5.18
 - [redox_users](https://gitlab.redox-os.org/redox-os/users) 0.5.3
 - [rfd](https://github.com/PolyMeilex/rfd) 0.17.2
 - [rgb](https://github.com/kornelski/rust-rgb) 0.8.53
+- [rope-sequence](https://www.npmjs.com/package/rope-sequence) 1.3.4
 - [rsqlite-vfs](https://github.com/Spxg/sqlite-wasm-rs) 0.2.0
 - [rusqlite](https://github.com/rusqlite/rusqlite) 0.43.0
 - [rust-ini](https://github.com/zonyitoo/rust-ini) 0.21.3
@@ -987,6 +1120,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [soup3](https://gitlab.gnome.org/World/Rust/soup3-rs) 0.5.0
 - [soup3-sys](https://gitlab.gnome.org/World/Rust/soup3-rs) 0.5.0
 - [spin](https://github.com/mvdnes/spin-rs.git) 0.10.1
+- [spin](https://github.com/mvdnes/spin-rs.git) 0.9.9
 - [sqlite-wasm-rs](https://github.com/Spxg/sqlite-wasm-rs) 0.6.3
 - [strsim](https://github.com/rapidfuzz/strsim-rs) 0.11.1
 - [style-mod](https://www.npmjs.com/package/style-mod) 4.1.5
@@ -994,6 +1128,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [synstructure](https://github.com/mystor/synstructure) 0.13.2
 - [synstructure](https://github.com/mystor/synstructure) 0.14.0
 - [sysinfo](https://github.com/GuillaumeGomez/sysinfo) 0.40.4
+- [tap](https://github.com/myrrlyn/tap) 1.0.1
 - [tiff](https://github.com/image-rs/image-tiff) 0.11.3
 - [tokio](https://github.com/tokio-rs/tokio) 1.54.1
 - [tokio-macros](https://github.com/tokio-rs/tokio) 2.7.2
@@ -1033,6 +1168,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [winnow](https://github.com/winnow-rs/winnow) 0.5.40
 - [winnow](https://github.com/winnow-rs/winnow) 1.0.5
 - [winreg](https://github.com/gentoo90/winreg-rs) 0.10.1
+- [wyz](https://github.com/myrrlyn/wyz) 0.5.1
 - [x11](https://github.com/AltF02/x11-rs.git) 2.21.0
 - [x11-dl](https://github.com/AltF02/x11-rs.git) 2.21.0
 - [xcb](https://github.com/rust-x-bindings/rust-xcb) 1.7.1

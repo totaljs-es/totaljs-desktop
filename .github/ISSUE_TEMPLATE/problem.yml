@@ -17,6 +17,7 @@ body:
         - TotalFiles
         - TotalImages
         - TotalLaunch
+        - TotalMail
         - TotalQuit
         - TotalShot
         - TotalSQL
