@@ -29,6 +29,7 @@ on:
           - totaledit
           - totaltraffic
           - totalapi
+          - totalmail
       ref:
         description: Commit, branch or tag of totaljs-desktop-src
         required: true
