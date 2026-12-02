@@ -94,6 +94,8 @@ On Windows and Linux, with Ctrl in the place of ⌘.
 
 TotalMail connects only to the mail servers of your accounts, and to the sites of the images and links of a message when you ask for them. The mail kept on this computer is sealed with a key in the secure store of your system, and so are your passwords. Nothing is collected about you.
 
+If you connect an AI, what it reads goes to that assistant, and to the company behind it if it does not run on your computer.
+
 ## Report a problem
 
 [Open an issue](https://github.com/totaljs-es/totaljs-desktop/issues/new/choose) and choose TotalMail, with its version and your system.

@@ -37,6 +37,10 @@ An app connects only where you tell it to, and only to do what you asked:
 
 What you send through those connections goes to those servers, under their own terms.
 
+LessCode, TotalMail and TotalSQL can work with an AI client of your computer, only if you
+connect it. What it reads in them goes to that assistant, and to the company behind it if it
+does not run on your computer, under their own terms.
+
 ## Updates
 
 When an app is installed from the Microsoft Store or Homebrew, they handle its updates.
