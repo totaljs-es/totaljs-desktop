@@ -30,7 +30,7 @@ TotalTraffic shows the traffic of the apps of your computer as it happens: each 
 The settings walk you through three steps.
 
 1. **The proxy** starts with the app at `127.0.0.1:9191`, or the port you choose. Nothing from the network can use it.
-2. **Which apps go through it.** Every app of the computer, with one button that points the proxy of the system at TotalTraffic; it goes back as it was when you turn it off, stop the proxy or quit, and at the next start if TotalTraffic was closed by force. Or only the commands of a terminal: copy the line it gives you and paste it there. Any other app, a virtual machine or a phone can use `127.0.0.1` and the port as its HTTP and HTTPS proxy.
+2. **Which apps go through it.** Every app of the computer, with one button that points the proxy of the system at TotalTraffic; it goes back as it was when you turn it off, stop the proxy or quit, and at the next start if TotalTraffic was closed by force. Or only the commands of a terminal: copy the line it gives you and paste it there. Any other app of this computer can use `127.0.0.1` and the port as its HTTP and HTTPS proxy.
 3. **Reading HTTPS.** HTTPS is closed to anyone in the middle. To read it, TotalTraffic makes a certificate on your computer, whose key stays in the keychain of the system; you trust it with the system's own prompt, and remove it from the app. Then write the domains whose HTTPS you want to read: `api.example.com`, `*.example.com` for the names under it. Every other domain goes through untouched, and only where it went and how much is shown.
 
 ## What you see

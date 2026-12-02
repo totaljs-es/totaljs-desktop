@@ -33,7 +33,7 @@ TotalSSH is a terminal for your servers over SSH: each session in its tab, sever
 - **Side by side.** Up to four terminals in one tab, next to each other or one over another, with a line between them to drag.
 - **This computer.** A terminal with your own shell, like any other tab.
 - **When a session ends,** the terminal says so, and Enter connects again where it was.
-- **In the terminal.** Find in what it has shown, copy and paste, clear, a menu of its own on a right click, and an address of the web that opens in your browser with the key of the window held.
+- **In the terminal.** Find in what it has shown, copy and paste, clear, a menu of its own on a right click, and an address of the web that opens in your browser when you click it with ⌘ or Ctrl held.
 
 ## The way to a server
 

@@ -22,7 +22,7 @@ An app connects only where you tell it to, and only to do what you asked:
 - the servers, databases and APIs you add to it (for example over SSH, SFTP, FTP, S3,
   WebDAV, HTTP or a database connection);
 - the Total.js Code instances you open in TotalCode;
-- in TotalEdit, the icon list of Total.js, when you open the icon picker;
+- in TotalEdit, the icons of Total.js, when you open the icon picker or a file that uses them;
 - in TotalFetch, when its summary shows your public IP address, a request to
   api.ipify.org, which answers with that address;
 - in TotalLaunch, when you search the web, your browser opens the search engine you chose
@@ -46,4 +46,4 @@ The apps are tools for developers and are not directed at children.
 If this page changes, the new version is published here with the date below.
 Questions: [open a discussion](https://github.com/totaljs-es/totaljs-desktop/discussions).
 
-Last updated: 1 December 2026.
+Last updated: 2 December 2026.

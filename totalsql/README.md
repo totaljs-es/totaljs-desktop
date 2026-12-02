@@ -48,7 +48,7 @@ TotalSQL writes a whole database to a SQL file that makes it again, with nothing
 
 Roles and permissions belong to the server and are not written.
 
-### PostgreSQL images with pg_dump
+### PostgreSQL copies with pg_dump
 
 For PostgreSQL, TotalSQL can also write the copy with `pg_dump`, the tool of PostgreSQL itself. It adds the permissions, takes the whole database at one instant, and can write the compressed archive that `pg_restore` reads (`.dump`), which restores the whole database or only some of its tables.
 

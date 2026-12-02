@@ -108,7 +108,7 @@ On Windows and Linux, with Ctrl in the place of ⌘ and Alt in the place of ⌥.
 
 ## Privacy
 
-TotalEdit works on your computer. It connects only to the servers whose folders you open and, once, to the Total.js CDN for its icons. Language servers run on your computer. Nothing is collected about you.
+TotalEdit works on your computer. It connects only to the servers whose folders you open and to the Total.js CDN, for its icons. Language servers run on your computer. Nothing is collected about you.
 
 ## Report a problem
 
