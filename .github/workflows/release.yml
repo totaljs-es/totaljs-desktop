@@ -74,6 +74,22 @@ jobs:
           persist-credentials: false
           path: src
 
+      - name: The shared mail engine
+        # A submodule on git.guiles.es, read with a key that can only read it.
+        if: hashFiles('src/.gitmodules') != ''
+        shell: bash
+        env:
+          KEY: ${{ secrets.MAIL_ENGINE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$KEY" > "$HOME/.ssh/mail_engine"
+          chmod 600 "$HOME/.ssh/mail_engine"
+          echo '[git.guiles.es]:2222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ0yMyYbTN0HlwIwRwFOm7E2Wz+sbLQgjS3/zP09NmXY' > "$HOME/.ssh/mail_engine_host"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/mail_engine -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/mail_engine_host" \
+            git -C src submodule update --init
+          rm -f "$HOME/.ssh/mail_engine"
+
       - name: Name and version
         id: meta
         working-directory: src/apps/${{ inputs.app }}
@@ -167,6 +183,22 @@ jobs:
           persist-credentials: false
           path: src
 
+      - name: The shared mail engine
+        # A submodule on git.guiles.es, read with a key that can only read it.
+        if: hashFiles('src/.gitmodules') != ''
+        shell: bash
+        env:
+          KEY: ${{ secrets.MAIL_ENGINE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$KEY" > "$HOME/.ssh/mail_engine"
+          chmod 600 "$HOME/.ssh/mail_engine"
+          echo '[git.guiles.es]:2222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ0yMyYbTN0HlwIwRwFOm7E2Wz+sbLQgjS3/zP09NmXY' > "$HOME/.ssh/mail_engine_host"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/mail_engine -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/mail_engine_host" \
+            git -C src submodule update --init
+          rm -f "$HOME/.ssh/mail_engine"
+
       - name: Rust for ${{ matrix.target }}
         working-directory: src
         run: |
@@ -224,6 +256,22 @@ jobs:
           ssh-key: ${{ secrets.SRC_DEPLOY_KEY }}
           persist-credentials: false
           path: src
+
+      - name: The shared mail engine
+        # A submodule on git.guiles.es, read with a key that can only read it.
+        if: hashFiles('src/.gitmodules') != ''
+        shell: bash
+        env:
+          KEY: ${{ secrets.MAIL_ENGINE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$KEY" > "$HOME/.ssh/mail_engine"
+          chmod 600 "$HOME/.ssh/mail_engine"
+          echo '[git.guiles.es]:2222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ0yMyYbTN0HlwIwRwFOm7E2Wz+sbLQgjS3/zP09NmXY' > "$HOME/.ssh/mail_engine_host"
+          GIT_SSH_COMMAND="ssh -i $HOME/.ssh/mail_engine -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/mail_engine_host" \
+            git -C src submodule update --init
+          rm -f "$HOME/.ssh/mail_engine"
 
       - name: Libraries of the web view
         run: |
