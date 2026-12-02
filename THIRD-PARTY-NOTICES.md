@@ -237,6 +237,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [cipher](https://github.com/RustCrypto/traits) 0.5.2
 - [cmac](https://github.com/RustCrypto/MACs) 0.7.2
 - [cmov](https://github.com/RustCrypto/utils) 0.5.4
+- [cms](https://github.com/RustCrypto/formats/tree/master/cms) 0.2.3
 - [compression-codecs](https://github.com/Nullus157/async-compression) 0.4.49
 - [compression-core](https://github.com/Nullus157/async-compression) 0.4.34
 - [concurrent-queue](https://github.com/smol-rs/concurrent-queue) 2.5.0
@@ -480,6 +481,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [opaque-debug](https://github.com/RustCrypto/utils) 0.3.1
 - [openssl-probe](https://github.com/rustls/openssl-probe) 0.2.2
 - [ordered-stream](https://github.com/danieldg/ordered-stream) 0.2.0
+- [p12-keystore](https://github.com/ancwrd1/p12-keystore) 0.2.1
 - [p256](https://github.com/RustCrypto/elliptic-curves/tree/master/p256) 0.13.2
 - [p256](https://github.com/RustCrypto/elliptic-curves) 0.14.0
 - [p384](https://github.com/RustCrypto/elliptic-curves/tree/master/p384) 0.13.1
@@ -493,6 +495,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [password-hash](https://github.com/RustCrypto/traits) 0.6.1
 - [paste](https://github.com/dtolnay/paste) 1.0.15
 - [pastey](https://github.com/as1100k/pastey) 0.1.1
+- [pbkdf2](https://github.com/RustCrypto/password-hashes/tree/master/pbkdf2) 0.12.2
 - [pbkdf2](https://github.com/RustCrypto/password-hashes) 0.13.0
 - [pem-rfc7468](https://github.com/RustCrypto/formats/tree/master/pem-rfc7468) 0.7.0
 - [pem-rfc7468](https://github.com/RustCrypto/formats) 1.0.0
@@ -502,11 +505,13 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [phc](https://github.com/RustCrypto/formats) 0.6.1
 - [pin-project](https://github.com/taiki-e/pin-project) 1.2.0
 - [pin-project-internal](https://github.com/taiki-e/pin-project) 1.2.0
-- [pin-project-lite](https://github.com/taiki-e/pin-project-lite) 0.2.18
+- [pin-project-lite](https://github.com/taiki-e/pin-project-lite) 0.2.19
 - [pin-utils](https://github.com/rust-lang/pin-utils) 0.1.1
 - [piper](https://github.com/smol-rs/piper) 0.2.5
 - [pkcs1](https://github.com/RustCrypto/formats/tree/master/pkcs1) 0.7.5
 - [pkcs1](https://github.com/RustCrypto/formats) 0.8.0
+- [pkcs12](https://github.com/RustCrypto/formats/tree/master/pkcs12) 0.1.0
+- [pkcs5](https://github.com/RustCrypto/formats/tree/master/pkcs5) 0.7.1
 - [pkcs5](https://github.com/RustCrypto/formats) 0.8.1
 - [pkcs8](https://github.com/RustCrypto/formats/tree/master/pkcs8) 0.10.2
 - [pkcs8](https://github.com/RustCrypto/formats) 0.11.0
@@ -554,6 +559,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [rand_pcg](https://github.com/rust-random/rngs) 0.10.3
 - [rayon](https://github.com/rayon-rs/rayon) 1.12.0
 - [rayon-core](https://github.com/rayon-rs/rayon) 1.13.0
+- [rc2](https://github.com/RustCrypto/block-ciphers) 0.8.1
 - [rcgen](https://github.com/rustls/rcgen) 0.14.10
 - [ref-cast](https://github.com/dtolnay/ref-cast) 1.0.27
 - [ref-cast-impl](https://github.com/dtolnay/ref-cast) 1.0.27
@@ -575,9 +581,11 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [rustls-platform-verifier](https://github.com/rustls/rustls-platform-verifier) 0.7.1
 - [rustls-platform-verifier-android](https://github.com/rustls/rustls-platform-verifier) 0.2.0
 - [rustversion](https://github.com/dtolnay/rustversion) 1.0.23
+- [salsa20](https://github.com/RustCrypto/stream-ciphers) 0.10.2
 - [salsa20](https://github.com/RustCrypto/stream-ciphers) 0.11.0
 - [scoped-tls](https://github.com/alexcrichton/scoped-tls) 1.0.1
 - [scopeguard](https://github.com/bluss/scopeguard) 1.2.0
+- [scrypt](https://github.com/RustCrypto/password-hashes/tree/master/scrypt) 0.11.0
 - [scrypt](https://github.com/RustCrypto/password-hashes) 0.12.0
 - [sec1](https://github.com/RustCrypto/formats/tree/master/sec1) 0.7.3
 - [sec1](https://github.com/RustCrypto/formats) 0.8.1

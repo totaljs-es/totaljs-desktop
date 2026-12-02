@@ -6,7 +6,7 @@
 <p align="center">Your mail accounts in one window: fast, safe with every message, and only on your computer.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.1-9ad959" alt="Version 0.1.1" />
+  <img src="https://img.shields.io/badge/version-0.1.2-9ad959" alt="Version 0.1.2" />
   <img src="https://img.shields.io/badge/status-ready-2ea44f" alt="Status: ready" />
   <img src="https://img.shields.io/badge/systems-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-0078d4" alt="macOS · Windows · Linux" />
 </p>
@@ -35,13 +35,13 @@ TotalMail keeps your mail accounts in one window, on your computer. It talks to 
 ## Reading
 
 - Messages are shown cleaned and shut in: nothing in them runs. Remote images, which tell the sender you opened the message, load only when you ask.
-- A warning shows when a sender looks like somebody else, hides an address in the name or could not be proven by your provider.
+- A warning shows when a sender looks like somebody else or imitates one of the people you write to, hides an address in the name or could not be proven by your provider.
 - Open a message in its own window, print it, or save it as an `.eml` file. `.eml` files open in TotalMail and can be added to a folder.
 
 ## Writing
 
 - Bold, lists, links and pictures in the text, or plain text without formatting. The message you answer goes below as it was, or between your lines.
-- The people you write to are completed as you type, from your own mail.
+- The people you write to are completed as you type, from your own mail. Emoji are found by a word.
 - Drafts are saved as you write, and kept in Drafts on your server when you close them. Go on with any of them, also one begun in another app.
 - **Undo** a message just sent, or **send it later**. Without a connection it waits and goes when there is one.
 
@@ -49,12 +49,21 @@ TotalMail keeps your mail accounts in one window, on your computer. It talks to 
 
 - **Snooze** a message: it leaves your inbox and comes back when you said.
 - **Filters and a vacation reply**, kept on your mail server when it allows it (ManageSieve), so they work with the computer off. Otherwise TotalMail does them while it is open.
+- **Folders**: make, rename and delete them, also one inside another, and empty Trash and Junk at once.
+- **Without a connection**, archive, move, delete and mark messages too: your server is told when there is one.
 - Archive, junk, flags and folders from the keyboard, from the menu of a message or by dragging it.
 - **Several messages at once**: choose them with ⌘ or Shift and a click, or all with ⌘A, and do it once for all of them.
 
 ## Encryption
 
-Sign and encrypt with OpenPGP. Make your key in the app or import it, and export your public key to give it to others. The keys of others come only from files you import and from their own messages: no key server is asked.
+- **OpenPGP**: make your key in the app or import it, and export your public key to give it to others.
+- **S/MIME**: import the certificate that your company or an authority gave you, from its `.p12` file, and write encrypted to anybody who signed a message to you.
+- The keys and certificates of others come only from files you import and from their own messages: no key server is asked.
+- Each message says who signed it and who vouches for it, or why its signature proves nothing.
+
+## An AI, if you want
+
+TotalMail has an MCP server for the AI clients of your computer. It is off until you turn it on. You choose the accounts, and whether it can leave drafts and propose sending and moving mail, which waits for your yes in the window. It is not given encrypted messages, and it never deletes anything for good.
 
 ## Keyboard
 
