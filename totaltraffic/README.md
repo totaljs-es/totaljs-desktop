@@ -41,21 +41,21 @@ The settings walk you through three steps.
 
 ## Send again
 
-Send a request again as it was, or change it and send it. Copy it as a `curl` command. Write a new one with ⌘N.
+Send a request again as it was, its body too, or change it and send it. Copy it as a `curl` command. Write a new one with ⌘N.
 
 ## Rules
 
-For the domains read, rules change what happens to the requests they fit; the first rule that fits does it.
+For plain HTTP and the domains read, rules change what happens to the requests they fit. When more than one fits, every pause stops the request; then the first rule with a file answers it, or else the first one with another server sends it there.
 
 - **Answer with a file** of your computer, with the status and kind you choose: the server is not asked.
 - **Send to another server**, keeping the path and the query: from production to `http://localhost:8000`, for example.
 - **Pause** the request, its answer or both, to change them in a panel before they go on: method, address, status, headers and body. Paused traffic waits up to ten minutes, then goes on as it was.
 
-Make a rule from the menu of any request in the list, with its address already written.
+Make a rule from the menu of any request in the list, with its address already written, and `?*` after it when it had a query.
 
 ## HAR
 
-Save what you see as HAR, the format of the tools of browsers, and open HAR files, from TotalTraffic or from a browser.
+Save what you see as HAR, the format of the tools of browsers, with its bodies unpacked, and open HAR files, from TotalTraffic or from a browser.
 
 ## Keyboard
 
@@ -76,7 +76,7 @@ On Windows and Linux, with Ctrl in the place of ⌘.
 ## Good to know
 
 - Firefox and some apps keep their own list of trusted certificates: give them the file of the certificate, which the settings show.
-- On Linux the certificate is trusted by hand, with the commands the app gives you, and the proxy of the system is set where the desktop has a setting for it (GNOME).
+- On Linux the certificate is trusted, and removed from the system, by hand, with the commands the app gives you, and the proxy of the system is set where the desktop has a setting for it (GNOME).
 - WebSockets go through on the domains that are not read.
 - Apps talk to TotalTraffic in HTTP/1.1; it talks to the servers as they prefer.
 

@@ -38,8 +38,8 @@ TotalShot captures your screen, lets you mark the capture up and shares it: copi
 - **Pen and highlighter** for whatever else.
 - **Words**, readable on any part of the capture.
 - **Numbered steps**, 1, 2, 3, numbered for you.
-- **Hide a part**, such as an email or a name, in squares that cannot be read back.
-- **Change anything.** Choose a mark to move it, stretch it from its handles, give it another colour or size, or take it out. Undo and do again as much as you need.
+- **Hide a part**, such as an email or a name, in squares that cannot be read back: they are not made from what they cover.
+- **Change anything.** Choose a mark to move it, give it another colour or size, or take it out. Arrows, lines, boxes, ovals and hidden parts are stretched from their handles. Undo and do again as much as you need.
 - **Crop** to the part that matters.
 
 ## Share it
@@ -80,7 +80,8 @@ On Windows and Linux, with Ctrl in the place of ⌘.
 ## Good to know
 
 - On the Mac, the first capture asks you to let TotalShot record the screen, in the settings of the system, and the Mac lets it do so once it is opened again. TotalShot takes you to that setting and opens again with one click.
-- On Windows an area is taken from the whole screen and opens ready to be cropped. On Linux the desktop itself asks what to capture.
+- The whole screen is the main one on the Mac, and the one with the pointer on Windows.
+- On Windows an area is taken from the whole screen and opens ready to be cropped, and a window is the one in front. On Linux the desktop itself asks what to capture.
 - Recording the screen is on the Mac for now.
 - The text of a capture is read by the Mac itself. On Linux it is read by Tesseract when it is installed. On Windows it is not read yet.
 

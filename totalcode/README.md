@@ -27,19 +27,19 @@ TotalCode is the desktop app of [Total.js Code](https://github.com/totaljs/code)
 
 ## What it does
 
-- **Your Code Editors as cards.** Each card shows the name, the local path, the address and the version of Code, or **Offline**. Search with ⌘F (Ctrl+F); Enter opens the first that matches.
+- **Your Code Editors as cards.** Each card shows the name, the local path, the address and the version of Code, or **Offline**. Search with ⌘F (Ctrl+F); Enter opens the first that matches and is not offline.
 - **A window becomes Code.** Choose a card and that window turns into the editor, in the same place and size. **Code Editors** (⌘⇧L) turns it back into the list, **New window** (⌘N) opens another one.
-- **The local copy of your files.** With a path to your repositories, Code offers *Save locally*, *Download last changes locally*, *Download source-code locally* and *Always local storing files*. TotalCode writes only inside that folder, and every repository gets its own subfolder.
-- **Your passwords in the keychain.** When you sign in to a Code, TotalCode offers to keep the password in the keychain of your system. Next time, a bar on the sign-in page fills it after Touch ID or the password of your Mac. The form of each Code Editor lists its saved sign-ins to remove them.
-- **Export & Import.** The list of your Code Editors as text, in the format of the Electron app of Code, to move it to another computer. A path for auto-backup keeps a copy after every change.
-- **Downloads and links.** Bundles and files go to the folder of the editor (bundles to `bundles/`), or to Downloads. Links to other sites open in your browser.
+- **The local copy of your files.** With a path to your repositories, Code offers *Save locally*, *Download last changes locally*, *Download source-code locally* and *Always local storing files*. TotalCode writes only inside that folder, and every project with a **Folder name** in its settings gets its own subfolder.
+- **Your passwords in the keychain.** When you sign in to a Code, TotalCode offers to keep the password in the keychain of your system. Next time, a bar on the sign-in page fills it. On the Mac it asks first for Touch ID or the password of the Mac, and not again for five minutes. The form of each Code Editor lists its saved sign-ins to remove them.
+- **Export & Import.** The list of your Code Editors as text, in the format of the Electron app of Code, to move it to another computer. A path for auto-backup keeps a copy after every change, and the app tells you if it cannot be written.
+- **Downloads and links.** Bundles and files go to the folder of the editor (bundles to `bundles/`), or to Downloads. Nothing that is there is written over. Links to other sites open in your browser.
 
 ## Keyboard
 
 | Keys | Action |
 | --- | --- |
 | ⌘F / Ctrl+F | Search the Code Editors |
-| Enter (in the search) | Open the first one that matches |
+| Enter (in the search) | Open the first one that matches and is not offline |
 | Alt + arrow (on a card) | Move it in the list |
 | ⌘⇧L / Ctrl+Shift+L | Back to the Code Editors |
 | ⌘N / Ctrl+N | New window |
@@ -48,7 +48,7 @@ TotalCode is the desktop app of [Total.js Code](https://github.com/totaljs/code)
 
 ## Privacy
 
-TotalCode talks only to the Code instances you add. Passwords never leave the keychain of your system, and nothing is collected about you.
+TotalCode talks only to the Code instances you add, and to the address you are writing, to see whether there is a Code there. Passwords are kept in the keychain of your system and go only to the sign-in page of their Code, when you ask for it. Nothing is collected about you.
 
 ## Report a problem
 

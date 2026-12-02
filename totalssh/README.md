@@ -37,7 +37,7 @@ TotalSSH is a terminal for your servers over SSH: each session in its tab, sever
 
 ## The way to a server
 
-- **Signing in.** A private key, the SSH agent of your system or a password.
+- **Signing in.** A private key, the SSH agent of your system (on Windows, the one of OpenSSH) or a password, which is also asked for when the others do not let in.
 - **Through another server.** Reach a machine that only another of your list can see. It may go through several.
 - **Ports carried.** A port of your computer leads to a database or a service behind a server while a terminal on it is open. A Docker container there is found by its name.
 - **From your SSH settings.** The servers you already have in `~/.ssh/config`, kept by choosing them, with the way between them. The file is only read.
@@ -60,7 +60,7 @@ TotalSSH is a terminal for your servers over SSH: each session in its tab, sever
 
 ## Keyboard
 
-On the Mac these go with ⌘. On Windows and Linux, with Ctrl and Shift, because Ctrl alone belongs to the terminal.
+On the Mac these go with ⌘. On Windows and Linux, with Ctrl and Shift, because Ctrl alone belongs to the terminal. To split downwards there, press Ctrl+Shift+O.
 
 | Keys | Action |
 | --- | --- |

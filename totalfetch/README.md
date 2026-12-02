@@ -28,8 +28,8 @@ TotalFetch puts a summary of your computer in your terminal: the kind of greetin
 ## What it shows
 
 - **System:** your operating system with its name (macOS Golden Gate 27.2.1), your computer (iMac (24-inch, 2023)), kernel, time since start, shell, terminal, processor and its load, memory, swap, disk, battery, language and local time.
-- **Developer tools:** the versions of Node.js, Git, Docker, Ollama and the Total.js 5 command, and your GitHub account in `gh`.
-- **Network:** your local IP address, and your public IP address if you turn it on (the only line that asks a server on the internet).
+- **Developer tools:** the versions of Node.js, Git, Docker, Ollama and the Total.js 5 command, and your GitHub account in `gh` if you turn it on (`gh` asks GitHub).
+- **Network:** your local IP address, and your public IP address if you turn it on (it asks `api.ipify.org`).
 
 Lines with nothing to say hide themselves: no battery on a desktop, no swap when none is in use.
 
@@ -52,6 +52,8 @@ The preview shows it on a dark or a light terminal, so you see where your colour
 | macOS and Linux | `~/.totaljs/bin/totalfetch` | a marked block at the end of `~/.zshrc` and `~/.bashrc`, and a file of its own for fish |
 | Windows | `%LOCALAPPDATA%\TotalJS\bin\totalfetch.exe` | a marked block in the PowerShell profiles |
 
+On Windows, PowerShell finds the command by its name; the Command Prompt needs its whole path.
+
 **Greet me when a terminal opens** turns the greeting on or off without touching those files again. Before a file is changed for the first time, a copy is kept next to it, and uninstalling takes out exactly what was put in.
 
 ```text
@@ -62,7 +64,7 @@ totalfetch --help     the options
 
 ## Privacy
 
-Everything is read from your computer as you look at it. Nothing is sent anywhere, unless you turn on the public IP address.
+Everything is read from your computer as you look at it. Nothing is sent anywhere, unless you turn on the public IP address or the GitHub account, the two lines that ask a server on the internet.
 
 ## Report a problem
 

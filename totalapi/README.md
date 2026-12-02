@@ -48,7 +48,7 @@ A Total.js 5 app writes `index.js.map` next to its `index.js` when it runs: ever
 
 ## Signing in
 
-- Each environment keeps its cookies: sign in once and the requests after it go as that user. Forget the cookies to sign out.
+- Each environment keeps its cookies until you quit: sign in once and the requests after it go as that user. Forget the cookies to sign out.
 - Or keep a value of an answer in a variable, such as the token after signing in, and use it in the auth of the collection.
 
 ## Checks and runs
@@ -78,7 +78,7 @@ On Windows and Linux, with Ctrl in the place of ⌘.
 ## Good to know
 
 - The map of a Total.js app is written when the app runs: if it is not next to `index.js`, start the app once.
-- When the routes of the app change, its map changes when it runs again; import it again to have them.
+- When the routes of the app change, its map changes when it runs again; import it again to have them, in a new collection: what you wrote in the one before stays there.
 - Secret variables are kept on each computer: whoever opens the collection elsewhere writes their own.
 
 ## Privacy

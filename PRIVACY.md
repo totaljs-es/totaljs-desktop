@@ -22,9 +22,12 @@ An app connects only where you tell it to, and only to do what you asked:
 - the servers, databases and APIs you add to it (for example over SSH, SFTP, FTP, S3,
   WebDAV, HTTP or a database connection);
 - the Total.js Code instances you open in TotalCode;
+- in LessCode, the list of components of Total.js (cdn.totaljs.com), when you open the window to
+  download them;
 - in TotalEdit, the icons of Total.js, when you open the icon picker or a file that uses them;
 - in TotalFetch, when its summary shows your public IP address, a request to
-  api.ipify.org, which answers with that address;
+  api.ipify.org, which answers with that address; and when it shows your GitHub account, the
+  `gh` command of your computer asks GitHub for it;
 - in TotalLaunch, when you search the web, your browser opens the search engine you chose
   with what you typed;
 - in TotalTraffic, the traffic of your own computer, which it shows only to you and never

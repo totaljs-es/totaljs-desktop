@@ -29,24 +29,24 @@ TotalSQL is a client for SQL databases: PostgreSQL, MySQL, MariaDB, SQL Server a
 
 - **Connections.** Save your databases in groups, each with the mark of its kind and its environment shown by shape and colour. Several can be open at once, each with its own tabs.
 - **Rows.** A table a page at a time, with filters, sorting and the count of rows. Columns move and take the width you give them, and each table remembers it.
-- **Changes you review.** Values, new rows and deletions wait in the grid until you read their SQL and save them together. A value is edited by its type: a choice for yes or no, a calendar for dates, checked JSON.
+- **Changes you review.** Values, new rows and deletions wait in the grid until you read their SQL and save them together, and nothing that waits is lost without asking. A value is edited by its type: a choice for yes or no, a calendar for dates, checked JSON.
 - **The row on the side.** Every value of the selected row whole, to read and to edit.
-- **Structure.** Columns, indexes, relations and rules of a table, added, changed and dropped from the window. Each change shows the SQL of its database before it runs.
+- **Structure.** Columns, indexes, relations and rules of a table, added, changed and dropped from the window. Each change shows the SQL of its database before it runs. SQLite changes less of a table in place: the type, the default and the NULL of a column, the relations and the rules need the table to be made again in a query.
 - **Queries.** A SQL editor with the dialect of the database and its table names. It runs the selection or everything, says what each statement did, and a running statement can be stopped. Each connection keeps its history and its saved queries.
 - **Besides tables.** Functions, procedures, sequences, types, triggers, events, extensions and roles, each with the SQL that makes it, as far as each database has them.
 - **Export.** A table with its filters, or a result, to CSV, CSV for Excel, JSON or INSERT statements.
 
 ## Care
 
-- **A care level for each connection.** Ask before any change (the default), run as written, or read-only.
-- **Encrypted connections.** The certificate of the server is checked, and a database behind an SSH server is reached through a tunnel whose key you trust first.
+- **A care level for each connection.** Ask before any change (the default), run as written, which asks only before destroying data, or read-only.
+- **Encrypted connections.** A new connection is not encrypted, which is what a database on this computer takes; choose the encryption, with the certificate of the server checked or not. A database behind an SSH server is reached through a tunnel whose key you trust first.
 - **Passwords.** Kept in the keychain of your system.
 
 ## Copies of a database
 
-TotalSQL writes a whole database to a SQL file that makes it again, with nothing else to install, for the five kinds of database. The file holds the tables in the order of their relations, their rows and their counters, the views, and what you choose of its extensions, types, sequences, functions, procedures, triggers and events. To restore it, open the file in a query of an empty database and run it.
+TotalSQL writes a whole database to a SQL file that makes it again, with nothing else to install, for the five kinds of database. The file holds the tables with their rows and their counters, their relations, the views, and what you choose of its extensions, types, sequences, functions, procedures, triggers and events. To restore it, open the file in a query of an empty database and run it. A file of more than 8 MB does not fit in the editor: run it with the tool of your database (`psql`, `mysql`, `sqlcmd`, `sqlite3`).
 
-Roles and permissions belong to the server and are not written.
+Roles and permissions belong to the server and are not written. The rows are read table by table, not at one instant.
 
 ### PostgreSQL copies with pg_dump
 
@@ -71,7 +71,7 @@ TotalSQL has an MCP server for an assistant on this computer. It is off until yo
 
 ## Privacy
 
-TotalSQL talks only to the databases you add. Passwords are kept in the keychain of your system and nowhere else. Nothing is collected about you.
+TotalSQL talks only to the databases and the SSH servers you add. When a database is in a Docker container behind SSH, it asks Docker on that server where the container is. Passwords are kept in the keychain of your system and nowhere else. Nothing is collected about you.
 
 ## Report a problem
 

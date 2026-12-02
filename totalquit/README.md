@@ -40,12 +40,12 @@ TotalQuit quits the apps you are not using: all of them at once, all but the one
 - **Sets.** Apps you quit together, under a name: "Before a call", "End of the day".
 - **Next to the clock.** Every action is in its menu, without opening the window. Closing the window leaves TotalQuit there, out of the Dock.
 - **With keys of your choice.** Quit every app but the one in front, from any app.
-- **Tidy up by itself.** If you want, an app not used for half an hour, an hour or a day is quit, and a notification says which. The apps you keep, and the one in front, stay.
+- **Tidy up by itself.** If you want, an app not used for a time you choose, from half an hour up to eight hours, is quit, and a notification says which. The apps you keep, and the one in front, stay.
 - **With your session.** It can open when you log in, straight next to the clock.
 
 ## Good to know
 
-- On the Mac and on Windows each app asks before losing what is not saved. On Linux most apps quit without asking, so TotalQuit asks you first, and does not tidy up by itself. Linux does not let it hide other apps either.
+- On the Mac and on Windows each app asks before losing what is not saved. On Linux most apps quit without asking, so TotalQuit asks you first, and does not tidy up by itself. Linux does not tell which app is in front or let it hide other apps either, so there "all but the one you are working in", its keys and hiding are not offered.
 - Some apps run their pages or documents in processes of the system rather than their own, and that memory is not counted with them.
 - The Finder on the Mac and the Explorer on Windows are needed by the system: they are shown, never quit.
 

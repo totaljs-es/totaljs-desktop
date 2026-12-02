@@ -23,7 +23,7 @@
 <p align="center">On a Mac with <a href="https://brew.sh">Homebrew</a>: <code>brew trust totaljs-es/tap &amp;&amp; brew install --cask totaljs-es/tap/totalfiles</code></p>
 <!-- /header -->
 
-TotalFiles is a file manager with two panels: two folders side by side, on your computer or on a server over SFTP, to copy, move and publish files between them.
+TotalFiles is a file manager with two panels: two folders side by side, on your computer or on a server over SFTP, FTP, S3 or WebDAV, to copy, move and publish files between them.
 
 ## What it does
 
@@ -50,7 +50,7 @@ TotalFiles is a file manager with two panels: two folders side by side, on your 
 - **Delete on the server.** A server has no Trash, so TotalFiles tells you before deleting for good. A folder goes with everything in it; a link goes, never what it points at.
 - **Search the server.** Find names in its subfolders and jump to them.
 - **Edit a file of the server.** It opens in its app; each time you save it, it goes back to the server, as an upload does. Only the file as it was before you started is kept as a copy.
-- **Synchronize two folders.** See first what is new, changed or only in the destination, then copy only that, and, if you want, take away what is only in the destination. On a server what is replaced or taken away is kept in a `totalfiles-sync-…` folder; on your computer it goes to the Trash. Over FTP files are compared by size, as FTP servers tell their times too roughly.
+- **Synchronize two folders.** See first what is new, changed or only in the destination, then copy only that, and, if you want, take away what is only in the destination. It works the same with any kind of server. On a server what is replaced or taken away is kept in a folder at the top of the destination, `.totalfiles-sync-…` over SFTP, which is hidden, and `totalfiles-sync-…` elsewhere; on your computer it goes to the Trash. Over FTP files are compared by size, as FTP servers tell their times too roughly.
 - **Permissions.** Over SFTP, who may read, write and run a file or folder, in boxes or as numbers.
 
 ## Keyboard

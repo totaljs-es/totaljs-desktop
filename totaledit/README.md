@@ -27,7 +27,7 @@ TotalEdit is an editor for code and text that opens at once and stays out of the
 
 ## The editor
 
-- **Many cursors.** ⌘D adds the next match of what is selected, ⌃⌘G (Alt+F3 elsewhere) every match at once, ⌥⌘↑ and ⌥⌘↓ a cursor above or below, Alt and the pointer a column, ⇧⌘L one cursor at the end of each selected line. What you type goes everywhere at once.
+- **Many cursors.** ⌘D adds the next match of what is selected, ⌃⌘G (Alt+F3 elsewhere) every match at once, ⌥⌘↑ and ⌥⌘↓ a cursor above or below, Alt and the pointer a column, ⇧⌘L splits the selection into its lines, each with its cursor. What you type goes everywhere at once.
 - **Colours for more than twenty languages**: JavaScript and TypeScript, HTML, CSS, JSON, Markdown, Rust, Python, Go, PHP, Java, C and C++, C#, Kotlin, Swift, Ruby, Lua, SQL, YAML, TOML, XML, shell and Dockerfile.
 - **Find and replace** in the file, with whole words, case and regular expressions; fold blocks, comment lines, sort them, remove repeated ones, change their case.
 - **Two sides** next to each other, each with its own tabs. Drag a tab to reorder it or to the other side.
@@ -48,11 +48,12 @@ Open a folder on a server over SFTP and work on it as on your computer: go to an
 
 - The server is trusted by its fingerprint the first time, and you are warned if it ever changes.
 - Sign in with the SSH agent, a key file or a password. A password or a passphrase is kept in the keychain of the system only if you want.
+- Finding looks in 20,000 files of up to 2 MB at most, without the folders that tools make (`node_modules`, `target`, `dist` and others).
 - Each file is saved next to the original first and then put in its place, so a cut connection never leaves it half written.
 
 ## Language help
 
-TotalEdit uses the language servers already installed on your computer: completions that know your code, errors as you write, the documentation of a name under the pointer, go to the definition (F12), find the references (⇧F12), rename a symbol everywhere (F2) and format the file.
+TotalEdit uses the language servers already installed on your computer: completions that know your code, errors as you write, the documentation of a name under the pointer, go to the definition (F12), find the references (⇧F12) and rename a symbol (F2) in the files on screen, and format the file.
 
 It finds them where your terminal does: `rust-analyzer`, `typescript-language-server`, `pyright`, `gopls`, `clangd`, `sourcekit-lsp` and others. The status bar says `LSP` when one helps with the file open.
 
@@ -65,7 +66,7 @@ It finds them where your terminal does: `rust-analyzer`, `typescript-language-se
 
 ## The terminal
 
-Ctrl+` opens a terminal under the editor, with your own shell, in the folder of the project. Several at once, in tabs; drag its edge to make it taller.
+Ctrl+` opens a terminal under the editor, with your own shell (the Command Prompt on Windows), in the folder of the project. Several at once, in tabs; drag its edge to make it taller.
 
 ## Files as they are
 
@@ -82,7 +83,7 @@ Ctrl+` opens a terminal under the editor, with your own shell, in the folder of 
 | ⌃G | Go to a line |
 | ⇧⌘P | Every command |
 | ⌘D | Add the next match as a cursor |
-| ⇧⌘L | A cursor at the end of each selected line |
+| ⇧⌘L | Split the selection into lines, each with its cursor |
 | ⌥⌘↑ ⌥⌘↓ | A cursor above or below |
 | ⌘F | Find and replace in the file |
 | ⇧⌘F | Find in the project |
@@ -90,7 +91,7 @@ Ctrl+` opens a terminal under the editor, with your own shell, in the folder of 
 | ⌘S · ⇧⌘S · ⌥⌘S | Save · save as · save all |
 | ⇧⌘T | Open the tab closed last |
 | ⌥⌘← ⌥⌘→ | Previous and next tab |
-| ⇧⌘← ⇧⌘→ | Move the tab |
+| ⇧⌘← ⇧⌘→ | Move the tab, with the keyboard on it |
 | ⌘\ | Two sides, or one |
 | ⌘B | Show or hide the sidebar |
 | Ctrl+` | Show or hide the terminal |
@@ -102,8 +103,8 @@ On Windows and Linux, with Ctrl in the place of ⌘ and Alt in the place of ⌥.
 
 ## Good to know
 
-- Language help needs the language server of each language installed on your computer; without one, the file still has its colours and completion of its words.
-- The Total.js icons come from the Total.js CDN the first time a file names one, and are kept to work without a connection afterwards.
+- Language help needs the language server of each language installed on your computer; without one, the file still has its colours, and HTML, CSS, SQL, JavaScript, TypeScript, Python and Go have some completions.
+- The Total.js icons come from the Total.js CDN the first time a file names one, and are kept to work without a connection afterwards. They are asked for again after two weeks.
 - Files larger than 64 MB, and files that are not text, are not opened.
 
 ## Privacy

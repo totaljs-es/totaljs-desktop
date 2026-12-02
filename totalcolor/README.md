@@ -35,7 +35,7 @@ TotalColor is for the colours of your work: take one from your screen, see it wr
 
 ## From any app
 
-- **Next to the clock.** Ask TotalColor to stay there and its mark picks a colour and copies it, without opening the window. What was copied shows beside the mark for a moment.
+- **Next to the clock.** Ask TotalColor to stay there and its mark picks a colour and copies it, without opening the window. On the Mac, what was copied shows beside the mark for a moment.
 - **With keys of your choice.** The same from the keyboard, whatever app you are in.
 
 ## Does it read?
@@ -54,7 +54,7 @@ TotalColor is for the colours of your work: take one from your screen, see it wr
 
 - **Colours kept together.** With a name each, to find them again, in the order you give them: drag one, or move it with the keyboard. All your palettes are in view, a click away.
 - **Written out.** As CSS variables, SCSS variables, JSON, a plain list or a palette for drawing programs (GPL, which GIMP, Inkscape and Krita read), to copy or to save to a file.
-- **Read back.** Open a palette of a drawing program, a style sheet or any file with colours in it, or paste the text, and keep the ones it has.
+- **Read back.** Open a palette of a drawing program (GPL), a style sheet or another text file of up to 2 MB, or paste the text, and keep the colours it has, written as `#9AD959`, `rgb(…)`, `hsl(…)` or `oklch(…)`.
 
 ## Keyboard
 

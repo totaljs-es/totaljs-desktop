@@ -30,11 +30,11 @@ TotalImages makes pictures lighter: it packs them tighter, makes them smaller an
 - **Drop and go.** Drop pictures or whole folders on the window, or choose them. It reads JPEG, PNG, WebP, GIF, TIFF and BMP, and on a Mac the HEIC of phones.
 - **Formats.** Write them as JPEG, PNG, WebP or AVIF, or each in the format it has, with the quality you choose for the formats that have one.
 - **PNG with fewer colours.** For screenshots and logos: a PNG with at most 256 colours, or fewer, is far lighter and keeps what is see-through.
-- **Pictures that move.** A GIF or a WebP that moves is written as a WebP that moves, with all its frames.
+- **Pictures that move.** Choose WebP, and a GIF that moves is written as a WebP that moves, with all its frames. With any other format it is left as it is.
 - **Size.** Make them fit inside a box or take a part of their size. A picture is never made larger.
 - **Compare before you save.** A picture next to its lighter copy, with a line to move between them and the quality to try while you look.
 - **Settings with a name.** Three given (for the web, for mail, thumbnails) and your own.
-- **How much you saved.** Each picture shows how much lighter it is, and the list its total. A picture that cannot be lighter is left as it is.
+- **How much you saved.** Each picture shows how much lighter it is, and the list its total. A picture that cannot be lighter is left as it is, unless you chose another format or size: then it is written, and its row says that it is not lighter.
 
 ## Where they go
 
@@ -44,7 +44,7 @@ TotalImages makes pictures lighter: it packs them tighter, makes them smaller an
 
 ## On its own
 
-- **Watched folders.** A picture that arrives in a folder you watch is made lighter at once, with the settings of the moment.
+- **Watched folders.** A picture that arrives in a folder you watch is made lighter at once, with the settings of the moment. A folder of a disk that is not connected is watched again when it comes back.
 - **The clipboard, on the Mac.** A screenshot sent to the clipboard is made lighter there, so it is pasted lighter into a mail or a chat. A picture copied with its page or its file is left alone.
 - **With the window closed.** While it has folders or the clipboard to watch, TotalImages stays next to the clock of your system, and comes back from there.
 

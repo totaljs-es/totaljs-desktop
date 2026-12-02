@@ -46,7 +46,7 @@ Open **AI → Connect an AI…** in LessCode. The window shows the address, the 
 | Code mode | `http://127.0.0.1:7230/$mcp/client.js` |
 | Authentication | `Authorization: Bearer <token>` |
 
-LessCode takes the port `7230` when it is free, or the next free one up to `7239`, so your AI clients keep working from one launch to the next. The token is made the first time and kept in the keychain of your computer. Without it, LessCode answers `401`: a web page open in your browser cannot reach your flows. If the token reaches someone it should not, **Make a new token** in the same window.
+LessCode takes the port `7230` when it is free, or the next free one up to `7239`, so your AI clients keep working from one launch to the next. The token is made the first time and kept in the keychain of your computer. Without it, the MCP endpoint answers `401`. The designer opens only in the window of the app, so a web page open in your browser cannot read or change your flows. If the token reaches someone it should not, **Make a new token** in the same window.
 
 ### Claude Code
 
@@ -97,10 +97,12 @@ curl -H 'Authorization: Bearer <token>' 'http://127.0.0.1:7230/$mcp/client.js' -
 // Node.js 18+
 const api = require('./lesscode.js')('<token>');
 
-const flow = await api.Flow_read({});
-for (const node of Object.values(flow.design))
-  node.x += 40;
-await api.Flow_save({ input: { design: flow.design } });
+(async function() {
+  const flow = await api.Flow_read({});
+  for (const node of Object.values(flow.design))
+    node.x += 40;
+  await api.Flow_save({ input: { design: flow.design } });
+})();
 ```
 
 ### The tools
@@ -109,7 +111,7 @@ await api.Flow_save({ input: { design: flow.design } });
 | --- | --- |
 | `Flow_read` | The whole design: every node with its component, config, connections and position, the variables, and whether the flow is paused. |
 | `Flow_save` | Applies a new design, as **Apply** does in the designer. |
-| `Flow_components` | The installed components with their inputs, outputs and default config. |
+| `Flow_components` | The installed components with their ids, inputs, outputs and default config. |
 | `Component_read` | The source code of a component. |
 | `Component_save` | Installs a component or replaces its code. |
 | `Component_remove` | Uninstalls a component. |

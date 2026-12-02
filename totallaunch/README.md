@@ -30,13 +30,13 @@ TotalLaunch opens apps, files and commands with one shortcut, from wherever you 
 - **One shortcut, any app.** Press your keys and the bar opens over what you are doing; Esc or a click elsewhere closes it.
 - **Apps.** A few letters of the name, Enter, and it opens.
 - **Files.** On the Mac, files of your folders by their name: Enter opens one, ⌘Enter shows it in its folder.
-- **Sums.** Write `(1280 - 15) * 3` or `√16 + 2^3` and the answer is there; Enter copies it.
+- **Sums.** Write `(1280 - 15%) * 3`, `15% of 200` or `√16 + 2^3` and the answer is there; Enter copies it.
 - **The web.** Anything else can be searched on the web, with the engine you choose.
 
 ## Clipboard history
 
 - **What you copied.** The bar opened empty shows the last texts you copied; a word of one finds it. Enter copies it again.
-- **Yours only.** The last 200 texts, on this computer and nowhere else. Clear them, forget one, or turn the history off in the settings.
+- **Yours only.** The last 200 texts, on this computer and nowhere else. Clear them, forget one, or turn the history off in the settings, which clears them too.
 
 ## Windows in place
 
@@ -45,7 +45,7 @@ TotalLaunch opens apps, files and commands with one shortcut, from wherever you 
 
 ## The computer
 
-- **Lock the screen** and **sleep**, from the bar.
+- **Lock the screen** and **sleep**, from the bar. On the Mac, locking turns the screen off: it asks for your password as its settings say, in Lock Screen.
 - **Next to the clock**, and opening with your session if you want.
 
 ## Keyboard
