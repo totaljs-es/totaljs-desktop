@@ -47,7 +47,7 @@
 - **Private.** No telemetry. Passwords and keys stay in the secure store of your system.
 - **Keyboard first.** Shortcuts for every action.
 - **Accessible.** Screen readers, high-contrast themes, system text size and reduced motion.
-- **Signed.** The macOS apps are signed and notarized by Apple. The Windows installers are not signed yet: the first time, SmartScreen says it protected your PC; choose **More info → Run anyway**.
+- **Signed.** The macOS apps are signed and notarized by Apple. On Windows, what the Microsoft Store installs is signed by Microsoft and kept up to date: each app that is there has the link on its page. The installers that you download here are not signed yet: the first time, SmartScreen says it protected your PC; choose **More info → Run anyway**.
 
 ## Help and ideas
 

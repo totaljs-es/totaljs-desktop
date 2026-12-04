@@ -15,7 +15,7 @@
 
 <p align="center">
   <b>macOS</b> <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-mac.dmg">Apple silicon and Intel</a><br>
-  <b>Windows</b> <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-x64-setup.exe">x64</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-x64.msi">x64 MSI</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-arm64-setup.exe">ARM64</a><br>
+  <b>Windows</b> <a href="https://apps.microsoft.com/detail/9N86D0PQDHW3">Microsoft Store</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-x64-setup.exe">x64</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-x64.msi">x64 MSI</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-windows-arm64-setup.exe">ARM64</a><br>
   <b>Linux x64</b> <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-amd64.deb">deb</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-x86_64.rpm">rpm</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-x86_64.AppImage">AppImage</a><br>
   <b>Linux ARM64</b> <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-arm64.deb">deb</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-aarch64.rpm">rpm</a> · <a href="https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-latest/LessCode-linux-aarch64.AppImage">AppImage</a>
 </p>
@@ -121,7 +121,7 @@ const api = require('./lesscode.js')('<token>');
 
 ## Download
 
-The Windows installers are not signed yet: the first time, SmartScreen says it protected your PC; choose **More info → Run anyway**.
+On Windows, the easiest is the [Microsoft Store](https://apps.microsoft.com/detail/9N86D0PQDHW3): the app comes signed by Microsoft and is kept up to date. The installers that you download here are not signed yet: the first time, SmartScreen says it protected your PC; choose **More info → Run anyway**.
 
 ## Report a problem
 
