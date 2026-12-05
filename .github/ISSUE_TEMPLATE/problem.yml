@@ -21,6 +21,7 @@ body:
         - TotalMail
         - TotalQuit
         - TotalShot
+        - TotalSocial
         - TotalSQL
         - TotalSSH
         - TotalTraffic

@@ -32,6 +32,8 @@ An app connects only where you tell it to, and only to do what you asked:
   `gh` command of your computer asks GitHub for it;
 - in TotalLaunch, when you search the web, your browser opens the search engine you chose
   with what you typed;
+- in TotalSocial, the networks you connect or post in, with the post and the files you publish
+  there;
 - in TotalTraffic, the traffic of your own computer, which it shows only to you and never
   sends anywhere.
 
@@ -39,9 +41,9 @@ What you send through those connections goes to those servers, under their own t
 
 TotalInvoice connects to nothing: you send your pro formas yourself.
 
-LessCode, TotalInvoice, TotalMail and TotalSQL can work with an AI client of your computer,
-only if you connect it. What it reads in them goes to that assistant, and to the company behind it if it
-does not run on your computer, under their own terms.
+LessCode, TotalInvoice, TotalMail, TotalSocial and TotalSQL can work with an AI client of your
+computer, only if you connect it. What it reads in them goes to that assistant, and to the
+company behind it if it does not run on your computer, under their own terms.
 
 ## Updates
 
