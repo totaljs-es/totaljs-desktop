@@ -12,6 +12,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 
 - [encoding_rs](https://github.com/hsivonen/encoding_rs) 0.8.44
 
+## (MIT AND Zlib)
+
+- [pako](https://www.npmjs.com/package/pako) 1.0.11
+
 ## (MIT OR Apache-2.0) AND Apache-2.0
 
 - [moka](https://github.com/moka-rs/moka) 0.12.16
@@ -40,6 +44,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 
 ## Apache-2.0
 
+- [@swc/helpers](https://www.npmjs.com/package/@swc/helpers) 0.5.24
 - [asyncband](https://github.com/apache/asyncband) 0.7.4
 - [asyncband](https://github.com/apache/asyncband) 0.8.1
 - [backon](https://github.com/Xuanwo/backon) 1.6.0
@@ -708,6 +713,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [typed-path](https://github.com/chipsenkbeil/typed-path) 0.13.0
 - [typeid](https://github.com/dtolnay/typeid) 1.0.3
 - [typenum](https://github.com/paholg/typenum) 1.20.1
+- [unicase](https://github.com/seanmonstar/unicase) 2.10.0
 - [unicode-bidi](https://github.com/servo/unicode-bidi) 0.3.18
 - [unicode-script](https://github.com/unicode-rs/unicode-script) 0.5.9
 - [unicode-security](https://github.com/unicode-rs/unicode-security) 0.1.3
@@ -884,6 +890,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [clipboard-win](https://github.com/DoumanAsh/clipboard-win) 5.4.3
 - [error-code](https://github.com/DoumanAsh/error-code) 3.4.0
 
+## BlueOak-1.0.0
+
+- [sax](https://www.npmjs.com/package/sax) 1.6.1
+
 ## CC0-1.0
 
 - [tiny-keccak](https://crates.io/crates/tiny-keccak) 2.0.2
@@ -908,6 +918,10 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 ## ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)
 
 - [aws-lc-sys](https://github.com/aws/aws-lc-rs) 0.47.0
+
+## Licence in the source
+
+- [png-js](https://www.npmjs.com/package/png-js) 1.1.0
 
 ## MIT
 
@@ -952,6 +966,8 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [@lezer/xml](https://www.npmjs.com/package/@lezer/xml) 1.0.6
 - [@lezer/yaml](https://www.npmjs.com/package/@lezer/yaml) 1.0.4
 - [@marijn/find-cluster-break](https://www.npmjs.com/package/@marijn/find-cluster-break) 1.0.4
+- [@noble/ciphers](https://www.npmjs.com/package/@noble/ciphers) 1.3.0
+- [@noble/hashes](https://www.npmjs.com/package/@noble/hashes) 1.8.0
 - [@xterm/addon-fit](https://www.npmjs.com/package/@xterm/addon-fit) 0.10.0
 - [@xterm/addon-search](https://www.npmjs.com/package/@xterm/addon-search) 0.15.0
 - [@xterm/addon-web-links](https://www.npmjs.com/package/@xterm/addon-web-links) 0.11.0
@@ -964,15 +980,21 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [atk-sys](https://github.com/gtk-rs/gtk3-rs) 0.18.2
 - [auto-launch](https://github.com/zzzgydi/auto-launch.git) 0.6.0
 - [av-scenechange](https://github.com/rust-av/av-scenechange) 0.14.1
+- [base64-js](https://www.npmjs.com/package/base64-js) 0.0.8
+- [base64-js](https://www.npmjs.com/package/base64-js) 1.5.1
+- [base64-js](https://www.npmjs.com/package/base64-js) 1.5.1
 - [bitfields](https://github.com/gregorygaines/bitfields-rs) 1.0.3
 - [bitfields-impl](https://github.com/gregorygaines/bitfields-rs) 1.0.3
 - [bitvec](https://github.com/bitvecto-rs/bitvec) 1.1.1
 - [block2](https://github.com/madsmtm/objc2) 0.6.2
+- [brotli](https://www.npmjs.com/package/brotli) 1.3.3
+- [browserify-zlib](https://www.npmjs.com/package/browserify-zlib) 0.2.0
 - [bytes](https://github.com/tokio-rs/bytes) 1.12.2
 - [cairo-rs](https://github.com/gtk-rs/gtk-rs-core) 0.18.5
 - [cairo-sys-rs](https://github.com/gtk-rs/gtk-rs-core) 0.18.2
 - [cargo_metadata](https://github.com/oli-obk/cargo_metadata) 0.19.2
 - [cfb](https://github.com/mdsteele/rust-cfb) 0.14.0
+- [clone](https://www.npmjs.com/package/clone) 2.1.2
 - [clsx](https://www.npmjs.com/package/clsx) 2.1.1
 - [codemirror](https://www.npmjs.com/package/codemirror) 6.0.2
 - [color_quant](https://github.com/image-rs/color_quant.git) 1.1.0
@@ -994,6 +1016,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [data-encoding](https://github.com/ia0/data-encoding) 2.11.1
 - [derive_more](https://github.com/JelteF/derive_more) 2.1.1
 - [derive_more-impl](https://github.com/JelteF/derive_more) 2.1.1
+- [dfa](https://www.npmjs.com/package/dfa) 1.2.0
 - [dlib](https://github.com/elinorbgr/dlib) 0.5.3
 - [dlopen2](https://github.com/OpenByteDev/dlopen2) 0.8.2
 - [dlopen2_derive](https://github.com/OpenByteDev/dlopen2) 0.4.3
@@ -1009,9 +1032,11 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [equator-macro](https://github.com/sarah-ek/equator/) 0.4.2
 - [esm-env](https://www.npmjs.com/package/esm-env) 1.2.2
 - [exoquant](https://github.com/exoticorn/exoquant-rs) 0.2.0
+- [fast-deep-equal](https://www.npmjs.com/package/fast-deep-equal) 3.1.3
 - [fax](https://github.com/pdf-rs/fax) 0.2.7
 - [fern](https://github.com/daboross/fern) 0.7.1
 - [filedescriptor](https://github.com/wezterm/wezterm) 0.8.3
+- [fontkit](https://www.npmjs.com/package/fontkit) 2.0.4
 - [funty](https://github.com/myrrlyn/funty) 2.0.0
 - [gbm](https://github.com/Smithay/gbm.rs) 0.18.0
 - [gbm-sys](https://github.com/Drakulix/gbm.rs/tree/master/gbm-sys) 0.4.0
@@ -1046,6 +1071,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [is-wsl](https://github.com/TheLarkInn/is-wsl) 0.4.0
 - [javascriptcore-rs](https://github.com/tauri-apps/javascriptcore-rs) 1.1.2
 - [javascriptcore-rs-sys](https://github.com/tauri-apps/javascriptcore-rs) 1.1.1
+- [js-md5](https://www.npmjs.com/package/js-md5) 0.8.3
 - [keyed_priority_queue](https://github.com/AngelicosPhosphoros/keyed_priority_queue) 0.4.2
 - [lazy-regex](https://github.com/Canop/lazy-regex) 3.6.2
 - [lazy-regex-proc_macros](https://github.com/Canop/lazy-regex/tree/main/src/proc_macros) 3.6.2
@@ -1056,11 +1082,13 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [libspa-sys](https://gitlab.freedesktop.org/pipewire/pipewire-rs) 0.10.1
 - [libsqlite3-sys](https://github.com/rusqlite/rusqlite) 0.40.0
 - [libwebp-sys](https://github.com/NoXF/libwebp-sys) 0.9.6
+- [linebreak](https://www.npmjs.com/package/linebreak) 1.1.0
 - [loop9](https://gitlab.com/kornelski/loop9.git) 0.1.5
 - [lru](https://github.com/jeromefroe/lru-rs.git) 0.18.5
 - [marked](https://www.npmjs.com/package/marked) 15.0.12
 - [maybe-rayon](https://github.com/shssoichiro/maybe-rayon) 0.1.1
 - [memoffset](https://github.com/Gilnaa/memoffset) 0.9.1
+- [mime_guess](https://github.com/abonander/mime_guess) 2.0.5
 - [mio](https://github.com/tokio-rs/mio) 1.2.5
 - [new_debug_unreachable](https://github.com/mbrubeck/rust-debug-unreachable) 1.0.6
 - [nix](https://github.com/nix-rust/nix) 0.28.0
@@ -1078,8 +1106,11 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [os_info](https://github.com/stanislav-tkach/os_info) 3.15.0
 - [os_pipe](https://github.com/oconnor663/os_pipe.rs) 1.2.3
 - [oxipng](https://github.com/oxipng/oxipng) 10.2.1
+- [pako](https://www.npmjs.com/package/pako) 0.2.9
 - [pango](https://github.com/gtk-rs/gtk-rs-core) 0.18.3
 - [pango-sys](https://github.com/gtk-rs/gtk-rs-core) 0.18.0
+- [pdfkit](https://www.npmjs.com/package/pdfkit) 0.18.0
+- [pdfmake](https://www.npmjs.com/package/pdfmake) 0.3.8
 - [pem](https://github.com/jcreekmore/pem-rs.git) 4.0.0
 - [phf](https://github.com/rust-phf/rust-phf) 0.13.1
 - [phf](https://github.com/rust-phf/rust-phf) 0.14.0
@@ -1104,11 +1135,13 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [prosemirror-state](https://www.npmjs.com/package/prosemirror-state) 1.4.4
 - [prosemirror-transform](https://www.npmjs.com/package/prosemirror-transform) 1.12.7
 - [prosemirror-view](https://www.npmjs.com/package/prosemirror-view) 1.44.0
+- [qrcode-generator](https://www.npmjs.com/package/qrcode-generator) 2.0.4
 - [quick-xml](https://github.com/tafia/quick-xml) 0.41.0
 - [quick-xml](https://github.com/tafia/quick-xml) 0.42.0
 - [radium](https://github.com/bitvecto-rs/radium) 0.7.0
 - [redox_syscall](https://gitlab.redox-os.org/redox-os/syscall) 0.5.18
 - [redox_users](https://gitlab.redox-os.org/redox-os/users) 0.5.3
+- [restructure](https://www.npmjs.com/package/restructure) 3.0.2
 - [rfd](https://github.com/PolyMeilex/rfd) 0.17.2
 - [rgb](https://github.com/kornelski/rust-rgb) 0.8.53
 - [rope-sequence](https://www.npmjs.com/package/rope-sequence) 1.3.4
@@ -1138,6 +1171,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [sysinfo](https://github.com/GuillaumeGomez/sysinfo) 0.40.4
 - [tap](https://github.com/myrrlyn/tap) 1.0.1
 - [tiff](https://github.com/image-rs/image-tiff) 0.11.3
+- [tiny-inflate](https://www.npmjs.com/package/tiny-inflate) 1.0.3
 - [tokio](https://github.com/tokio-rs/tokio) 1.54.1
 - [tokio-macros](https://github.com/tokio-rs/tokio) 2.7.2
 - [tokio-postgres-rustls](https://github.com/jbg/tokio-postgres-rustls) 0.14.0
@@ -1154,6 +1188,8 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [try-lock](https://github.com/seanmonstar/try-lock) 0.2.5
 - [twox-hash](https://github.com/shepmaster/twox-hash) 2.1.5
 - [uds_windows](https://github.com/haraldh/rust_uds_windows) 1.2.1
+- [unicode-properties](https://www.npmjs.com/package/unicode-properties) 1.4.1
+- [unicode-trie](https://www.npmjs.com/package/unicode-trie) 2.0.0
 - [urlencoding](https://github.com/kornelski/rust_urlencoding) 2.1.3
 - [urlpattern](https://github.com/denoland/rust-urlpattern) 0.6.0
 - [vscode-jsonrpc](https://www.npmjs.com/package/vscode-jsonrpc) 10.0.2
@@ -1181,6 +1217,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [x11-dl](https://github.com/AltF02/x11-rs.git) 2.21.0
 - [xcb](https://github.com/rust-x-bindings/rust-xcb) 1.7.1
 - [xdg-home](https://github.com/zeenix/xdg-home) 1.3.0
+- [xmldoc](https://www.npmjs.com/package/xmldoc) 2.0.3
 - [y4m](https://github.com/image-rs/y4m.git) 0.8.0
 - [zbus](https://github.com/dbus2/zbus/) 4.4.0
 - [zbus](https://github.com/z-galaxy/zbus/) 5.19.0
