@@ -32,6 +32,8 @@ An app connects only where you tell it to, and only to do what you asked:
   `gh` command of your computer asks GitHub for it;
 - in TotalLaunch, when you search the web, your browser opens the search engine you chose
   with what you typed;
+- in TotalChat, WhatsApp, Telegram, Messenger and Instagram, for the accounts you add, as their
+  own web does; TotalChat reads only the number of unread messages in the title of each page;
 - in TotalSocial, the networks you connect or post in, with the post and the files you publish
   there;
 - in TotalTraffic, the traffic of your own computer, which it shows only to you and never

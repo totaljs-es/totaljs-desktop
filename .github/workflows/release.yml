@@ -32,6 +32,7 @@ on:
           - totalmail
           - totalinvoice
           - totalsocial
+          - totalchat
       ref:
         description: Commit, branch or tag of totaljs-desktop-src
         required: true
