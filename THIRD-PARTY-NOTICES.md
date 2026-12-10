@@ -441,6 +441,7 @@ TotalImages writes JPEG files with code under the licence of the Independent JPE
 - [lock_api](https://github.com/Amanieu/parking_lot) 0.4.14
 - [log](https://github.com/rust-lang/log) 0.4.35
 - [mac-notification-sys](https://github.com/h4llow3En/mac-notification-sys) 0.6.15
+- [mac-usernotifications](https://github.com/hoodie/mac-usernotifications) 0.3.1
 - [mail-parser](https://github.com/stalwartlabs/mail-parser) 0.11.9
 - [manyhow](https://github.com/ModProg/manyhow) 0.11.4
 - [manyhow-macros](https://github.com/ModProg/manyhow) 0.11.4
