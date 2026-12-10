@@ -61,4 +61,4 @@ The apps are tools for developers and are not directed at children.
 If this page changes, the new version is published here with the date below.
 Questions: [open a discussion](https://github.com/totaljs-es/totaljs-desktop/discussions).
 
-Last updated: 5 December 2026.
+Last updated: 10 December 2026.
