@@ -69,7 +69,7 @@ jobs:
           path: src
 
       - name: The shared mail engine
-        # A submodule on git.guiles.es, read with a key that can only read it.
+        # A submodule on git.guiles.dev, read with a key that can only read it.
         if: hashFiles('src/.gitmodules') != ''
         shell: bash
         env:
@@ -79,7 +79,7 @@ jobs:
           mkdir -p "$HOME/.ssh"
           printf '%s\n' "$KEY" > "$HOME/.ssh/mail_engine"
           chmod 600 "$HOME/.ssh/mail_engine"
-          echo '[git.guiles.es]:2222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ0yMyYbTN0HlwIwRwFOm7E2Wz+sbLQgjS3/zP09NmXY' > "$HOME/.ssh/mail_engine_host"
+          echo '[git.guiles.dev]:2222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ0yMyYbTN0HlwIwRwFOm7E2Wz+sbLQgjS3/zP09NmXY' > "$HOME/.ssh/mail_engine_host"
           GIT_SSH_COMMAND="ssh -i $HOME/.ssh/mail_engine -o IdentitiesOnly=yes -o UserKnownHostsFile=$HOME/.ssh/mail_engine_host" \
             git -C src submodule update --init
           rm -f "$HOME/.ssh/mail_engine"
