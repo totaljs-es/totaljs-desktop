@@ -14,8 +14,8 @@ const title = conf.productName;
 // What an app needs from Windows beyond a plain desktop app, from `store` in its app.json:
 // - startupTask: it can open with the session, through the startup task of the package
 //   (the registry entry the app writes elsewhere stays inside the package);
-// - unvirtualizedRegistry: it changes settings of the user in the registry (TotalTraffic:
-//   the proxy of the system and the authorities it trusts), which must reach the real ones.
+// - unvirtualizedRegistry: it changes settings of the user in the registry that must reach
+//   the real ones (no app asks for it now: the Store refused it to TotalTraffic).
 const store = app.store || {};
 // The file types the app opens (TotalEdit), from the same list as its installers
 // (bundle.fileAssociations in tauri.conf.json), so it shows in "Open with" of Windows.
